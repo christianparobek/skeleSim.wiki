@@ -27,3 +27,4 @@
 * Consider inviting others from the wider Hackathon group (or beyond) who have required expertise to collaborate
 * Big task - documentation to help users understand parameter choice, simulator options. May be linked to shiny app, might form parts of the vignette. Collate resources, and form a list of questions or issues that the user will need to know about. We will make a page within the wiki to host this list (anyone?)
 * Next step - power analysis workflow. Hold off until we are further along with the null model implementation.
+* All get more familiar with GitHub and use it (Hilmar is there to help)
