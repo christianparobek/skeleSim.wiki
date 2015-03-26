@@ -24,4 +24,5 @@
 * Small task - enable the ability to skip iterative building of megalist (Eric to build skeleton)
 * Big task - ways to curb parameter options available within rmetasim/fastsimcoal. Use a shiny app to help select parameters? (Allan to send the group examples of shiny app; Christian to give it a go)
 * Consider inviting others from the wider Hackathon group (or beyond) who have required expertise to collaborate
-* Big task - documentation to help users understand parameter choice, simulator options. May be linked to shiny app, might form parts of the vignette. Collate resources, and form a list of questions or issues that the user will need to know about. We will 
+* Big task - documentation to help users understand parameter choice, simulator options. May be linked to shiny app, might form parts of the vignette. Collate resources, and form a list of questions or issues that the user will need to know about. We will make a page within the wiki to host this list (anyone?)
+* Next step - power analysis workflow. Hold off until we are further along with the null model implementation.
