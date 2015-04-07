@@ -22,7 +22,7 @@
 * Big task – use S4 class rather than megalist, easier to error-check that parameters etc. are entered appropriately (Allan,Eric)
 * Small task - all look into learning more about S4 classes, use tutorials
 * Small task – communicate with package developers, provide overview of genetic analysis functions and get working (Libby)
-* Medium task - look into how to interrupt an R task after a given amount of time (e.g. to see how many simulations run) (Michelle)[https://github.com/christianparobek/skeleSim/wiki/Ways-to-stop-the-simulation-runs]
+* Medium task - look into how to interrupt an R task after a given amount of time (e.g. to see how many simulations run) [(Michelle)][https://github.com/christianparobek/skeleSim/wiki/Ways-to-stop-the-simulation-runs]
 * Small task - enable the ability to skip iterative building of megalist (Eric to build skeleton)
 * Big task - ways to curb parameter options available within rmetasim/fastsimcoal. Use a shiny app to help select parameters? (Allan to send the group examples of shiny app; Christian to give it a go)
 * Consider inviting others from the wider Hackathon group (or beyond) who have required expertise to collaborate
