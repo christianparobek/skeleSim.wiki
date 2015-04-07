@@ -5,7 +5,7 @@ Will use RMetaSim to test
 library(rmetasim)
 ```
 
-## Based on Time elapsed
+#### Based on Time elapsed
 Stop the repeat after the elapsed time exceeds a certain amount. Set to 1 but does not match 1 second...      
 Using repeat{}
 
