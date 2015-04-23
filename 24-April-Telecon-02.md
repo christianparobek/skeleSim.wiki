@@ -20,7 +20,7 @@ Christian in absentia, all others present.
 
 **Discussed points:**
 
-Each to look over Christian's shiny progress, in own time.
+Each to look over Christian's shiny progress, in own time. Provide feedback if possible (you need 'markdown' package).
 
 Eric to take lead on making decisions regarding structure/slots of S4 class, others to get up to speed, and provide input - any slots missing? Is it collecting all that is necessary? Others classes we need to define to fit into this hierarchy? Specifically, what about the analysis functions? Scenario parameters (can there be a base scenario params class)? Is there some inherent hierarchy to these?
 
@@ -35,6 +35,9 @@ Need to coerce user into making decisions about what genetic attributes of the s
 First topic for discussion - target where we want to be by NIMBioS meeting
 
 Meeting times will need to be more frequent possibly. Try meet next week; decide next wednesday.
+
+
+
 
 
 
