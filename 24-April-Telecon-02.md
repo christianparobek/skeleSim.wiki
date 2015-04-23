@@ -1,4 +1,4 @@
-Christian in absentia, all other present.
+Christian in absentia, all others present.
 
 **Agenda set ahead of meeting:**
 
@@ -8,7 +8,7 @@ Christian in absentia, all other present.
 
 3) Other progress reports?
 
-4) Components of getting user input - how are we going to break up and tackle the front end input bits? (This is the biggest black hole for me as there are a lot of moving parts)
+4) Components of getting user input - how are we going to break up and tackle the front end input bits? (This is the biggest black hole for me as there are a lot of moving parts)- _discussed_
 
 5) Back end analytical steps still to do
 
@@ -21,7 +21,12 @@ Christian in absentia, all other present.
 **Discussion points:**
 
 Each to look over Christian's shiny progress, in own time.
-Eric to take lead on makeing decisions regarding structure of S4 class, other to get up to speed, and provide input, if interested.
+
+Eric to take lead on making decisions regarding structure of S4 class, other to get up to speed, and provide input, if interested.
+
+Priotize working out what options/slots we will offer users. This will determine the skeleton and workflow; ultimately the structure of the package.
+
+
 
 
 
