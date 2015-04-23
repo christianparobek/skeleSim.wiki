@@ -18,7 +18,7 @@ Christian in absentia, all others present.
 
 
 
-**Discussion points:**
+**Discussed points:**
 
 Each to look over Christian's shiny progress, in own time.
 
@@ -28,7 +28,7 @@ Prioritize working out what options/slots we will offer users. This will determi
 
 We want to cater to four possibilities/ways in which users can pull in data for their simulations: existing data in a csv, an existing R object, user defined matrix (every element), user defined dispersal kernal to then populate a migration matrix. Shiny could facilitate uploading of parameter list/options.
 
-We want to prioritize getting ONE option up and running. Let's focus on importing an existing matrix. Seems others have used shiny apps to do this.
+We want to prioritize getting ONE option up and running. Let's focus on importing an existing matrix. Seems others have used shiny apps to do this. Allan to look into this (that is, using a shiny app to import a matrix and make it into an R object).
 
 
 
