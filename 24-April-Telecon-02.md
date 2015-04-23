@@ -1,8 +1,16 @@
-Agenda set ahead of meeting:
+**Agenda set ahead of meeting:**
+
 1) Shiny progress update - Christian
+
 2) S4 class update - Eric
+
 3) Other progress reports?
+
 4) Components of getting user input - how are we going to break up and tackle the front end input bits? (This is the biggest black hole for me as there are a lot of moving parts)
+
 5) Back end analytical steps still to do
+
 6) Where do we want to be before the NIMBioS meeting
-7) Action items for the next two weeks.
+
+7) Action items for the next two weeks
+
