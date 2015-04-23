@@ -26,7 +26,7 @@ Eric to take lead on making decisions regarding structure of S4 class, other to 
 
 Prioritize working out what options/slots we will offer users. This will determine the skeleton and workflow; ultimately the structure of the package. For example, if they have several migration matrices they want to use in simulations, how do we best cater to this? Keeping in mind users may be naive to R and/or simulations. Do we cater to them editing the matrix in an interface?
 
-Shiny would facilitate uploading of parameter list/options, either loaded as a simple csv or an R object. Have the shiny app create and load the slot, i.e. an empty matrix that the user fills in.
+Shiny would facilitate uploading of parameter list/options, either loaded as a simple csv or an R object. Have the shiny app create and load the slot, i.e. an empty matrix that the user fills in. Also, use method similar to Allan's existing package that helps you populate a migration matrix, based on a known dispersal kernal.
 
 
 
