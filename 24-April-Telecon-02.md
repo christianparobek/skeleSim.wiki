@@ -30,6 +30,7 @@ We want to cater to four possibilities/ways in which users can pull in data for 
 
 We want to prioritize getting ONE option up and running. Let's focus on importing an existing matrix. Seems others have used shiny apps to do this. Allan to look into this (that is, using a shiny app to import a matrix and make it into an R object).
 
+Need to coerce user into making decisions about what genetic attributes of the simulations they will be interested in, so summary stats are stored, rather than the raw data. Analysis decisions will be a slot. Make an page on the GitHUB wiki to communicate about these.
 
 
 
