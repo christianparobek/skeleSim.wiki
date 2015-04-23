@@ -22,7 +22,7 @@ Christian in absentia, all others present.
 
 Each to look over Christian's shiny progress, in own time.
 
-Eric to take lead on making decisions regarding structure of S4 class, other to get up to speed, and provide input, if interested.
+Eric to take lead on making decisions regarding structure/slots of S4 class, others to get up to speed, and provide input.
 
 Prioritize working out what options/slots we will offer users. This will determine the skeleton and workflow; ultimately the structure of the package. For example, if they have several migration matrices they want to use in simulations, how do we best cater to this? Keeping in mind users may be naive to R and/or simulations. Do we cater to them editing the matrix in an interface?
 
