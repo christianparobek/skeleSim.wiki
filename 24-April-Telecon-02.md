@@ -1,3 +1,5 @@
+Christian in absentia, all other present.
+
 **Agenda set ahead of meeting:**
 
 1) Shiny progress update - Christian
@@ -13,4 +15,11 @@
 6) Where do we want to be before the NIMBioS meeting
 
 7) Action items for the next two weeks
+
+
+**Discussion points:**
+
+Each to look over Christian's shiny progress, in own time.
+
+
 
