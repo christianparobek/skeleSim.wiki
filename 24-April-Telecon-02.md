@@ -10,11 +10,11 @@ Christian in absentia, all others present.
 
 4) Components of getting user input - how are we going to break up and tackle the front end input bits? (This is the biggest black hole for me as there are a lot of moving parts)- _discussed_
 
-5) Back end analytical steps still to do
+5) Back end analytical steps still to do- _discussed_
 
-6) Where do we want to be before the NIMBioS meeting
+6) Where do we want to be before the NIMBioS meeting- _to be continued next meeting, first item_
 
-7) Action items for the next two weeks
+7) Action items for the next two weeks- _see below...._
 
 
 
@@ -31,6 +31,10 @@ We want to cater to four possibilities/ways in which users can pull in data for 
 We want to prioritize getting ONE option up and running. Let's focus on importing an existing matrix. Seems others have used shiny apps to do this. Allan to look into this (that is, using a shiny app to import a matrix and make it into an R object).
 
 Need to coerce user into making decisions about what genetic attributes of the simulations they will be interested in, so summary stats are stored, rather than the raw data. Analysis decisions will be a slot. Make an page on the GitHUB wiki to communicate about these.
+
+First topic for discussion - target where we want to be by NIMBioS meeting
+
+Meeting times will need to be more frequent possibly. Try meet next week; decide next wednesday.
 
 
 
