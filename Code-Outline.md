@@ -15,6 +15,7 @@ Load `skeleSim.params` object. Slots are defined as:
 - `@scenarios`: a list of `scenario.params` objects.
 - `@num.reps`: number of replicates to run.
 - `@sim.func`: a function that runs one replicate of the simulator. Must take and return only a `skeleSim.params` object.
+- `@sim.params': a list or object containing simulator-specific params. Used by `sim.func`.
 - `@last.sample`: result of last call to `sim.func`.
 - `@rep.analysis.func`: a function that analyzes the results of one simulation replicate.
 - `@rep.result`: result from last call to `rep.analysis.func`.
@@ -23,6 +24,9 @@ Load `skeleSim.params` object. Slots are defined as:
 - `@summary.results`: a list containing result from call to `sim.summary.func`.
 
 ## 3) Collect Simulator-Specific Parameters
+Load the `@sim.params` slot of the `skeleSim.params` object. This should contain an object that is used by `sim.func`. It can be a list or simulator-specific S4 class.
+
+This function should validate all parameters at the end to ensure that the simulation is ready to run.
 
 ## 4) Test-Run Simulator to Estimate Time
 
