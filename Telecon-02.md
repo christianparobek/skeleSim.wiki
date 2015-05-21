@@ -1,3 +1,5 @@
+Notes Telecon 2, April 24
+
 Christian in absentia, all others present.
 
 **Agenda set ahead of meeting:**
