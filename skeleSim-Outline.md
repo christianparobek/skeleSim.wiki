@@ -26,9 +26,9 @@ Load `skeleSim.params` object. Slots are defined as:
 Load parameters for each scenario for a simulator run into the `@scenario` slot. Contains the following slots:
 
 - `@num.pops`: number of populations.
-- `@pop.size': a vector \code{num.pop} long giving size of each populaiton.
-- `@sample.size': a vector \code{num.pop} long giving the number of samples to take from each population.
-- `@migration': a `num.pop` x `num.pop` matrix giving the migration rates between each population.
+- `@pop.size`: a vector \code{num.pop} long giving size of each populaiton.
+- `@sample.size`: a vector \code{num.pop} long giving the number of samples to take from each population.
+- `@migration`: a `num.pop` x `num.pop` matrix giving the migration rates between each population.
 - `@simulator.params` an object storing simulator-specific parameters. Can be a list or a simulator-specific class.
 
 This function should validate all parameters at the end to ensure that the simulation is ready to run.
