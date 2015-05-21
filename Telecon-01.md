@@ -1,3 +1,5 @@
+Notes Telecon 1, April 7?
+
 **To do list, issues raised on GitHub:**
 * to write questions to let the user modify parameters (e.g. ask them if they want to multiply mutation by 10)
 * to allow them to skip the questions entirely (choose fastsimcoal or rmetasim) - _discussed_
