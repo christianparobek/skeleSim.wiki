@@ -1,4 +1,5 @@
 Notes Telecon May 21
+Allan, Eric, Michelle, Sean present at start; Christian joined in about 15 minutes in; Libby couldn't connect
 
 Checking in on people's schedules next few weeks (fill in)
 
