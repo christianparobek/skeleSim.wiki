@@ -2,9 +2,11 @@ Welcome to the skeleSim wiki!
 
 Links to specific pages...
 
-[Telecon 01](https://github.com/christianparobek/skeleSim/wiki/7-April-Telecon-01)
+[Telecon 01](https://github.com/christianparobek/skeleSim/wiki/Telecon-01)
 
-[Telecon 02](https://github.com/christianparobek/skeleSim/wiki/24-April-Telecon-02)
+[Telecon 02](https://github.com/christianparobek/skeleSim/wiki/Telecon-02)
+
+[Telecon 03](https://github.com/christianparobek/skeleSim/wiki/Telecon-03)
 
 [Skelesim outline with process](https://github.com/christianparobek/skeleSim/wiki/skeleSim-Outline)
 
