@@ -10,6 +10,6 @@ Present: Christian, Allan, Sean, Libby
 * Sean suggested we implement an 'other' option when analysis functions are offered to the user. This would enable the user to develop their own analysis function, or to use an existing function that we have not included in our options.
 * Christian to develop moving to mutliple pages in R shiny.
 * There was a call to clean up the GitHub repository: move out redundant code, annotate existing code, join dots etc.
-*Scheduled to meet again at the same time, in two weeks: June 11.
+* Scheduled to meet again at the same time, in two weeks: June 11.
 
 
