@@ -8,6 +8,7 @@ Links to specific pages...
 
 [Telecon 03](https://github.com/christianparobek/skeleSim/wiki/Telecon-03)
 
+[Telecon 04](https://github.com/christianparobek/skeleSim/wiki/Telecon-04)
 
 [Skelesim outline with process](https://github.com/christianparobek/skeleSim/wiki/skeleSim-Outline)
 
