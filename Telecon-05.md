@@ -12,8 +12,8 @@
 * Eric is speeding up some functions in strataG.
 * We will likely provide users a choice of suites of functions, Libby will group functions and ask for suggestions from all of us. 
 * Libby will construct a list of all functions we will include. 
-* She will communicate to Eric 
-1. A name for each function for Eric to incorporate into the list
-2. The format of the input for each function (ie DNAbin, genind...)
-3. The format of the output 
+* She will communicate to Eric: 
++1. A name for each function for Eric to incorporate into the list
++2. The format of the input for each function (ie DNAbin, genind...)
++3. The format of the output 
 * Michelle will send wrapper and formating code to Libby. Both will finishing checking that input and outputs will work for Sean's visualization functions. 
