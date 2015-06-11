@@ -17,3 +17,8 @@
     2. The format of the input for each function (ie DNAbin, genind...)
     3. The format of the output 
 * Michelle will send wrapper and formating code to Libby. Both will finishing checking that input and outputs will work for Sean's visualization functions. 
+
+
+
+##### Next meetings
+* Small groups will meet on their own. Christian can chat with everyone.
