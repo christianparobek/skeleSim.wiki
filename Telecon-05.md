@@ -1,13 +1,13 @@
 ## June 11: Allan, Sean, Libby, Eric, Michelle
 
 
-### Allan and Sean
+##### Allan and Sean
 * Something about rmetasim....
 * tests and warnings for issues that might make the simulation time out - high fecundity - test if leading eigenvector is less than 1 for pops going extinct...
 * More Shiny things. (Sorry, I didn't take better notes here)
 
 
-### Michelle, Libby, and Eric
+##### Michelle, Libby, and Eric
 * Eric will structure the list to take desired functions.
 * Eric is speeding up some functions in strataG.
 * We will likely provide users a choice of suites of functions, Libby will group functions and ask for suggestions from all of us. 
