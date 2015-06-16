@@ -2,30 +2,34 @@ The SkeleSim user will likely have a question, or use of the simulated data in m
 
 ###Haploid sequence data
 **Population specific**
-* localFst - Beta of Weir and Hill 2002 NOT of Foll and Gaggiotti 2006)
+* localFST - Beta of Weir and Hill 2002 NOT of Foll and Gaggiotti 2006
 * HapFreq <- haplotype frequencies of each population
 * HapDiv <- haplotype diversities of each population
-* NucDiv <- nucleotide diversity by site
+* EffHap <- Effective number of haplotypes
+* NucDiv <- nucleotide diversity by locus
 * UHap <- percent unique haplotypes
-* TajD <- Tajima’s D
+* TajD <- Tajima’s D _- not sure about including this_
 
 **Population pair-wise**
 * NeiD <- Nei's Da for each pair of populations
-* Fst <- pairwise FST
-* Phist <- pairwise phiST, Excoffier et al. 1992
+* FST <- Nei's pairwise FST
+* GST <- Nei's pairwise GST
+* DJost <- This function calculates Jost's D
+* GprimeST <- This function calculates Hedrick's G'st
+* PhiST <- pairwise phiST, Excoffier et al. 1992
 
 **Global statistics**
 * AMOVA <- analysis of molecular variance
-* Global Fst
+* globalFST
 
 
 ###Microsatellite/SNP data
 
 **Population specific**
-* localFst <- Beta of Weir and Hill 2002 NOT of Foll and Gaggiotti 2006
+* localFST <- Beta of Weir and Hill 2002 NOT of Foll and Gaggiotti 2006
 * HWE <- test for Hardy-Weinberg equilibrium
 * AlFreqs <- compute scaled allele frequencies
-* AlRich <- rarified allele counts, produces a table of rows (loci) and columns (pops), min.all is the number of alleles used for rarefaction
+* AlRich <- rarefied allele counts, produces a table of rows (loci) and columns (pops), min.all is the number of alleles used for rarefaction
 
 **Population pair-wise**
 * DJost <- This function calculates Jost's D
@@ -35,4 +39,4 @@ The SkeleSim user will likely have a question, or use of the simulated data in m
 
 **Global statistics**
 * AMOVA <- analysis of molecular variance
-* Global Fst 
+* globalFST 
