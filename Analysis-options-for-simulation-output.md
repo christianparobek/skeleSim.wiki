@@ -9,6 +9,7 @@ The SkeleSim user will likely have a question, or use of the simulated data in m
 * NucDiv <- nucleotide diversity by locus
 * UHap <- percent unique haplotypes
 * TajD <- Tajima’s D _- not sure about including this_
+* Ne <- effective population size
 
 **Population pair-wise**
 * NeiD <- Nei's Da for each pair of populations
@@ -30,6 +31,10 @@ The SkeleSim user will likely have a question, or use of the simulated data in m
 * HWE <- test for Hardy-Weinberg equilibrium
 * AlFreqs <- compute scaled allele frequencies
 * AlRich <- rarefied allele counts, produces a table of rows (loci) and columns (pops), min.all is the number of alleles used for rarefaction
+* He <- Heterozygosity
+* Fis <- inbreeding coefficient
+* GWstat <- Garza Williamson statistic
+* Ne <- effective population size
 
 **Population pair-wise**
 * DJost <- This function calculates Jost's D
