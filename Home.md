@@ -16,4 +16,4 @@ Links to specific pages...
 
 [Michelle ideas to stop running process after time-out](https://github.com/christianparobek/skeleSim/wiki/Ways-to-stop-the-simulation-runs)
 
-[Bumps/ Questions a user might have](https://github.com/christianparobek/skeleSim/wiki/Bumps-for-a-potential-user)
+[Bumps for a potential user](https://github.com/christianparobek/skeleSim/wiki/Bumps-for-a-potential-user)
