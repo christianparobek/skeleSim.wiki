@@ -12,8 +12,8 @@ Links to specific pages...
 
 [Telecon 05](https://github.com/christianparobek/skeleSim/wiki/Telecon-05)
 
-[Skelesim outline with process](https://github.com/christianparobek/skeleSim/wiki/skeleSim-Outline)
+[Skelesim outline with process- Eric](https://github.com/christianparobek/skeleSim/wiki/skeleSim-Outline)
 
-[Michelle ideas to stop running process after time-out](https://github.com/christianparobek/skeleSim/wiki/Ways-to-stop-the-simulation-runs)
+[Ways to stop the simulation runs- Michelle](https://github.com/christianparobek/skeleSim/wiki/Ways-to-stop-the-simulation-runs)
 
-[Bumps for a potential user](https://github.com/christianparobek/skeleSim/wiki/Bumps-for-a-potential-user)
+[Bumps for a potential user- Sean](https://github.com/christianparobek/skeleSim/wiki/Bumps-for-a-potential-user)
