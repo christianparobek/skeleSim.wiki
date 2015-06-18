@@ -2,9 +2,9 @@
 
 
 ##### Allan and Sean
-* Something about rmetasim....
-* tests and warnings for issues that might make the simulation time out - high fecundity - test if leading eigenvector is less than 1 for pops going extinct...
-* More Shiny things. (Sorry, I didn't take better notes here)
+* Discussing rmetasim
+* Need to think on tests and warnings for issues that might make the simulation time out or crash, such as high fecundity (huge number of offspring), or go extinct (demography too low)- test if leading eigenvector is less than 1 for pops going extinct...
+* More Shiny things. Would be great to see more shiney code up on github so we can each see it, make suggestions, try it out.
 
 
 ##### Michelle, Libby, and Eric
@@ -21,4 +21,4 @@
 
 
 ##### Next meetings
-* Small groups will meet on their own. Christian can chat with everyone.
+* Small groups will meet on their own (Allan/ Sean, Michelle/ Libby/ Eric). Christian can chat with everyone, especially Allan- to share Shiney code so we can all see it and play with it
