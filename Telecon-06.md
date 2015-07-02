@@ -16,11 +16,11 @@ Graphing- how to present the user the results, especially pairwise FST, etc
 
 Next steps- hypothesis testing, comparing multiple scenarios, 
 * comparing observed and expected data (next simplest)
-* * make sure the population order is the same in the observed and simulated data results
-* * * way of tagging the populations to make sure they are compared
-* * * pull labels from their observed dataset (instead of labelling them pop1, pop2)- 2 column matrix
-* * analysis fits right into our workflow, make sure its analyzed by same version of analysis program
-* * * user input as special case of simulated output
+  * make sure the population order is the same in the observed and simulated data results
+    * way of tagging the populations to make sure they are compared
+    * pull labels from their observed dataset (instead of labelling them pop1, pop2)- 2 column matrix
+  * analysis fits right into our workflow, make sure its analyzed by same version of analysis program
+    * user input as special case of simulated output
 
 keep thinking on other options of what user would want to do next, after making null distributions
 
