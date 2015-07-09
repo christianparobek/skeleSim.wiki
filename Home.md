@@ -16,6 +16,8 @@ Links to specific pages...
 
 [Telecon 06](https://github.com/christianparobek/skeleSim/wiki/Telecon-06)
 
+[Telecon 07](https://github.com/christianparobek/skeleSim/wiki/Telecon-07)
+
 [Skelesim outline with process- Eric](https://github.com/christianparobek/skeleSim/wiki/skeleSim-Outline)
 
 [Ways to stop the simulation runs- Michelle](https://github.com/christianparobek/skeleSim/wiki/Ways-to-stop-the-simulation-runs)
