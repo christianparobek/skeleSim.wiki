@@ -31,7 +31,7 @@ ovl <- overallTest(g, nrep = 5,stat.list = statList("chi2"), quietly = TRUE)
 ####_Target stats: use mean.pct to represent Nei's Da_
 nucDiv<-nucleotideDivergence(g) 
 
-nucDiv[[1]]$within
+nucDiv"[[1]]"$within
 
 ####_Target stats: Fu's F_
 FusFs(g)
