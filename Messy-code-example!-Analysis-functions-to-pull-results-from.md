@@ -7,7 +7,7 @@ ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE
 ##POPULATION
 ###_Target stats: allele frequencies_
 alleleFreqs(msats, by.strata = TRUE)
-## Target stats: no.alleles, allelic.richness, obs.He, exp.He, theta, unique.alleles
+##_Target stats: no.alleles, allelic.richness, obs.He, exp.He, theta, unique.alleles_
 smry <- summarizeLoci(msats, by.strata = TRUE)
 
 ##PAIRWISE
