@@ -3,7 +3,7 @@
 ##GLOBAL
 ####_Target stats: Chi2,D,Fst,F'st,Gst,G'st,G"st + p-values_
 ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE)     
-<global.wide>
+     <global.wide>
 
 ##POPULATION
 ####_Target stats: allele frequencies_
