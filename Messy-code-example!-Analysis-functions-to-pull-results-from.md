@@ -1,22 +1,22 @@
 #Genotype data
 
 ##GLOBAL
-###_Target stats: Chi2,D,Fst,F'st,Gst,G'st,G"st + p-values_
+####_Target stats: Chi2,D,Fst,F'st,Gst,G'st,G"st + p-values_
 ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE)
 
 ##POPULATION
-###_Target stats: allele frequencies_
+####_Target stats: allele frequencies_
 alleleFreqs(msats, by.strata = TRUE)
-##_Target stats: no.alleles, allelic.richness, obs.He, exp.He, theta, unique.alleles_
+####_Target stats: no.alleles, allelic.richness, obs.He, exp.He, theta, unique.alleles_
 smry <- summarizeLoci(msats, by.strata = TRUE)
 
 ##PAIRWISE
-###_Target stats: Chi2, D, Fst, F'st, Gst, G'st, G"st + p-values_
+####_Target stats: Chi2, D, Fst, F'st, Gst, G'st, G"st + p-values_
 pws <- pairwiseTest(msats, nrep = 5,stat.list = list(statGst), quietly = TRUE)
 
 pws[1]$result
 
-###_Target stats: shared alleles_
+####_Target stats: shared alleles_
 sharedAlleles(msats)
 
 
@@ -24,26 +24,26 @@ sharedAlleles(msats)
 #Haplotype data
 
 ##GLOBAL
-###_Target stats: Chi2, Fst, PHist + p-values_
+####_Target stats: Chi2, Fst, PHist + p-values_
 ovl <- overallTest(g, nrep = 5,stat.list = statList("chi2"), quietly = TRUE)
 
 ##POPULATION
-###_Target stats: use mean.pct to represent Nei's Da_
+####_Target stats: use mean.pct to represent Nei's Da_
 nucDiv<-nucleotideDivergence(g) 
 
 nucDiv[[1]]$within
 
-###_Target stats: Fu's F_
+####_Target stats: Fu's F_
 FusFs(g)
 
-###_Target stats: Tajima's D_
+####_Target stats: Tajima's D_
 tajimasD(g)
 
-###_Target stats: num. alleles, pct.unique.alleles, Heterozygosity_
+####_Target stats: num. alleles, pct.unique.alleles, Heterozygosity_
 smry <- summary(g, by.strata = TRUE)
 
 ##PAIRWISE
-###_Target stats: Nei's Da and mean.pct_
+####_Target stats: Nei's Da and mean.pct_
 nucDiv<-nucleotideDivergence(g)
 
 nucDiv[[1]]$between
