@@ -1,58 +1,58 @@
-# ####Genotype data
+#Genotype data
 
-## # GLOBAL
-## Target stats: Chi2,D,Fst,F'st,Gst,G'st,G"st + p-values
+##GLOBAL
+###_Target stats: Chi2,D,Fst,F'st,Gst,G'st,G"st + p-values_
 ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE)
 
-## # POPULATION
-## Target stats: allele frequencies
+##POPULATION
+###_Target stats: allele frequencies_
 alleleFreqs(msats, by.strata = TRUE)
 ## Target stats: no.alleles, allelic.richness, obs.He, exp.He, theta, unique.alleles
 smry <- summarizeLoci(msats, by.strata = TRUE)
 
-## # PAIRWISE
-## Target stats: Chi2, D, Fst, F'st, Gst, G'st, G"st + p-values
+##PAIRWISE
+###_Target stats: Chi2, D, Fst, F'st, Gst, G'st, G"st + p-values_
 pws <- pairwiseTest(msats, nrep = 5,stat.list = list(statGst), quietly = TRUE)
 
 pws[1]$result
 
-## Target stats: shared alleles
+###_Target stats: shared alleles_
 sharedAlleles(msats)
 
 
 
-# ####Haplotype data
+#Haplotype data
 
-## # GLOBAL
-## Target stats: Chi2, Fst, PHist + p-values
+##GLOBAL
+###_Target stats: Chi2, Fst, PHist + p-values_
 ovl <- overallTest(g, nrep = 5,stat.list = statList("chi2"), quietly = TRUE)
 
-## # POPULATION
-## Target stats: use mean.pct to represent Nei's Da
+##POPULATION
+###_Target stats: use mean.pct to represent Nei's Da_
 nucDiv<-nucleotideDivergence(g) 
 
 nucDiv[[1]]$within
 
-## Target stats: Fu's F
-FusFs(g)#not working, too few seqs?
+###_Target stats: Fu's F_
+FusFs(g)
 
-## Target stats: Tajima's D
-tajimasD(g)#not working, too few seqs?
+###_Target stats: Tajima's D_
+tajimasD(g)
 
-# Target stats: num. alleles, pct.unique.alleles, Heterozygosity
+###_Target stats: num. alleles, pct.unique.alleles, Heterozygosity_
 smry <- summary(g, by.strata = TRUE)
 
-## # PAIRWISE
-## Target stats: Nei's Da and mean.pct
+##PAIRWISE
+###_Target stats: Nei's Da and mean.pct_
 nucDiv<-nucleotideDivergence(g)
 
 nucDiv[[1]]$between
 
-#...or
+_...or_
 
 neiDa(g)
 
-## Target stats: Chi2, Fst and PHIst
+###_Target stats: Chi2, Fst and PHIst_
 pws <- pairwiseTest(g, nrep = 5, stat.list = list(statGst), quietly = TRUE)
 
 pws[1]$result
