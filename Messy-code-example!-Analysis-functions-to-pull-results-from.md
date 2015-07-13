@@ -2,13 +2,15 @@
 
 ##GLOBAL
 ####_Target stats: Chi2,D,Fst,F'st,Gst,G'st,G"st + p-values_
-ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE)
+ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE)     
+<global.wide>
 
 ##POPULATION
 ####_Target stats: allele frequencies_
 alleleFreqs(msats, by.strata = TRUE)
 ####_Target stats: no.alleles, allelic.richness, obs.He, exp.He, theta, unique.alleles_
-smry <- summarizeLoci(msats, by.strata = TRUE)
+smry <- summarizeLoci(msats, by.strata = TRUE)        
+"smry.wide"
 
 ##PAIRWISE
 ####_Target stats: Chi2, D, Fst, F'st, Gst, G'st, G"st + p-values_
