@@ -8,10 +8,17 @@ ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE
 ##POPULATION
 ####_Target stats: allele frequencies_
 alleleFreqs(msats, by.strata = TRUE)
-####_Target stats: no.alleles, allelic.richness, obs.He, exp.He, theta, unique.alleles_
+####_Target stats: allelic.richness, obs.He, exp.He, theta, unique.alleles_
 smry <- summarizeLoci(msats, by.strata = TRUE)        
 "smry.wide"
-#### Target stats: Hardy-Weinberg test- chi^2, df, Pr(chi^2 >) per locus
+
+##LOCUS
+####_Target stats: allele frequencies_
+alleleFreqs(msats)
+####_Target stats: no.alleles_
+smry <- summarizeLoci(msats)        
+"smry.wide"
+####_Target stats: Hardy-Weinberg test chi^2, df, Pr(chi^2 >) per locus_
 library(pegas) _Using genind object_
 
 hw.test(nancycats)
@@ -45,7 +52,7 @@ smry <- summary(g, by.strata = TRUE)
 ##PAIRWISE
 ####_Target stats: Nei's dA_
 neiDa(g)
-###_Target stats: Chi2, Fst and PHIst_
+####_Target stats: Chi2, Fst and PHIst_
 pws <- pairwiseTest(g, nrep = 5, stat.list = list(statGst), quietly = TRUE)
 
 pws[1]$result
