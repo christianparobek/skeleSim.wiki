@@ -3,21 +3,18 @@
 ##GLOBAL
 ####_Target stats: Chi2,D,Fst,F'st,Gst,G'st,G"st + p-values_
 ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE)     
-     <global.wide>
 
 ##POPULATION
 ####_Target stats: allele frequencies_
 alleleFreqs(msats, by.strata = TRUE)
 ####_Target stats: allelic.richness, obs.He, exp.He, theta, unique.alleles_
 smry <- summarizeLoci(msats, by.strata = TRUE)        
-"smry.wide"
 
 ##LOCUS
 ####_Target stats: allele frequencies_
 alleleFreqs(msats)
 ####_Target stats: no.alleles_
 smry <- summarizeLoci(msats)        
-"smry.wide"
 ####_Target stats: Hardy-Weinberg test chi^2, df, Pr(chi^2 >) per locus_
 library(pegas) _Using genind object_
 
@@ -48,6 +45,12 @@ FusFs(g)
 tajimasD(g)
 ####_Target stats: num. alleles, pct.unique.alleles, Heterozygosity_
 smry <- summary(g, by.strata = TRUE)
+
+##LOCUS
+####_Target stats: nucleotide.diversity_
+nucleotideDiversity(g)
+####_Target stats: num. haplotypes, Heterozygosity_
+smry <- summary(g)
 
 ##PAIRWISE
 ####_Target stats: Nei's dA_
