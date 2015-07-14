@@ -30,11 +30,6 @@ sharedAlleles(msats)
 ovl <- overallTest(g, nrep = 5,stat.list = statList("chi2"), quietly = TRUE)
 
 ##POPULATION
-####_Target stats: use mean.pct to represent Nei's Da_
-nucDiv<-nucleotideDivergence(g) 
-
-nucDiv"[[1]]"$within
-
 ####_Target stats: Fu's F_
 FusFs(g)
 
@@ -45,13 +40,7 @@ tajimasD(g)
 smry <- summary(g, by.strata = TRUE)
 
 ##PAIRWISE
-####_Target stats: Nei's Da and mean.pct_
-nucDiv<-nucleotideDivergence(g)
-
-nucDiv[[1]]$between
-
-_...or_
-
+####_Target stats: Nei's dA_
 neiDa(g)
 
 ###_Target stats: Chi2, Fst and PHIst_
