@@ -5,14 +5,10 @@
 ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE)     
 
 ##POPULATION
-####_Target stats: allele frequencies_
-alleleFreqs(msats, by.strata = TRUE)
 ####_Target stats: allelic.richness, obs.He, exp.He, theta, unique.alleles_
 smry <- summarizeLoci(msats, by.strata = TRUE)        
 
 ##LOCUS
-####_Target stats: allele frequencies_
-alleleFreqs(msats)
 ####_Target stats: no.alleles_
 smry <- summarizeLoci(msats)        
 ####_Target stats: Hardy-Weinberg test chi^2, df, Pr(chi^2 >) per locus_
