@@ -14,7 +14,7 @@ smry <- summarizeLoci(msats)
 ####_Target stats: Hardy-Weinberg test chi^2, df, Pr(chi^2 >) per locus_
 library(pegas) _Using genind object_
 
-hw.test(nancycats)
+hw.test(msats)
 
 ##PAIRWISE
 ####_Target stats: Chi2, D, Fst, F'st, Gst, G'st, G"st + p-values_
@@ -23,8 +23,10 @@ pws <- pairwiseTest(msats, nrep = 5,stat.list = list(statGst), quietly = TRUE)
 pws[1]$result
 ####_Target stats: shared alleles_
 sharedAlleles(msats)
+####_Target stats: nucleotide.divergence, Nei's dA mean.pct_
+dA<-nucleotideDivergence(dloop)
 
-
+dA[[1]]$between
 
 #Haplotype data
 
@@ -41,6 +43,10 @@ FusFs(g)
 tajimasD(g)
 ####_Target stats: num. alleles, pct.unique.alleles, Heterozygosity_
 smry <- summary(g, by.strata = TRUE)
+####_Target stats: nucleotide.divergence, Nei's dA mean.pct_
+dA<-nucleotideDivergence(dloop)
+
+dA[[1]]$within
 
 ##LOCUS
 ####_Target stats: nucleotide.diversity_
