@@ -23,10 +23,7 @@ pws <- pairwiseTest(msats, nrep = 5,stat.list = list(statGst), quietly = TRUE)
 pws[1]$result
 ####_Target stats: shared alleles_
 sharedAlleles(msats)
-####_Target stats: nucleotide.divergence, Nei's dA mean.pct_
-dA<-nucleotideDivergence(dloop)
 
-dA[[1]]$between
 
 #Haplotype data
 
@@ -55,8 +52,10 @@ nucleotideDiversity(g)
 smry <- summary(g)
 
 ##PAIRWISE
-####_Target stats: Nei's dA_
-neiDa(g)
+####_Target stats: nucleotide.divergence, Nei's dA mean.pct_
+dA<-nucleotideDivergence(dloop)
+
+dA[[1]]$between
 ####_Target stats: Chi2, Fst and PHIst_
 pws <- pairwiseTest(g, nrep = 5, stat.list = list(statGst), quietly = TRUE)
 
