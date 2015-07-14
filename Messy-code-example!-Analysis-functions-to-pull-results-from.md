@@ -11,13 +11,16 @@ alleleFreqs(msats, by.strata = TRUE)
 ####_Target stats: no.alleles, allelic.richness, obs.He, exp.He, theta, unique.alleles_
 smry <- summarizeLoci(msats, by.strata = TRUE)        
 "smry.wide"
+#### Target stats: Hardy-Weinberg test- chi^2, df, Pr(chi^2 >) per locus
+library(pegas) _Using genind object_
+
+hw.test(nancycats)
 
 ##PAIRWISE
 ####_Target stats: Chi2, D, Fst, F'st, Gst, G'st, G"st + p-values_
 pws <- pairwiseTest(msats, nrep = 5,stat.list = list(statGst), quietly = TRUE)
 
 pws[1]$result
-
 ####_Target stats: shared alleles_
 sharedAlleles(msats)
 
@@ -30,19 +33,18 @@ sharedAlleles(msats)
 ovl <- overallTest(g, nrep = 5,stat.list = statList("chi2"), quietly = TRUE)
 
 ##POPULATION
+####_Target stats: nucleotide.diversity_
+nucleotideDiversity(g)
 ####_Target stats: Fu's F_
 FusFs(g)
-
 ####_Target stats: Tajima's D_
 tajimasD(g)
-
 ####_Target stats: num. alleles, pct.unique.alleles, Heterozygosity_
 smry <- summary(g, by.strata = TRUE)
 
 ##PAIRWISE
 ####_Target stats: Nei's dA_
 neiDa(g)
-
 ###_Target stats: Chi2, Fst and PHIst_
 pws <- pairwiseTest(g, nrep = 5, stat.list = list(statGst), quietly = TRUE)
 
