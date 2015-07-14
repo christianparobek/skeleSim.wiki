@@ -60,3 +60,5 @@ dA[[1]]$between
 pws <- pairwiseTest(g, nrep = 5, stat.list = list(statGst), quietly = TRUE)
 
 pws[1]$result
+####_Target stats: shared.haplotypes(alleles)_
+sharedAlleles(g)
