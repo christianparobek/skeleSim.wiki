@@ -2,7 +2,7 @@
 
 ##LOCUS
 #####_each calculated per locus and per population x locus_
-####_Target stats: num.alleles, allelic.richness, obs.He, exp.He, theta, percent.unique.alleles 
+####_Target stats: num.alleles, allelic.richness, obs.He, exp.He, theta, percent.unique.alleles_ 
 smryLoci <- summarizeLoci(msats) 
 
 smryPop <- summarizeLoci(msats, by.strata = TRUE)           
