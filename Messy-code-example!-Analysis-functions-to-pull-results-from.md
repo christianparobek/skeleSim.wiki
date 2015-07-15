@@ -1,3 +1,7 @@
+     library(strataG.devel)
+     library(adegenet)
+     library(pegas)
+
 #GENIND
 
 ##LOCUS
@@ -19,8 +23,20 @@
      #To implement
 ####_Target stats: allelic.diversity_
      #To implement [1-sum(freq^2)]
-####_Target stats: FIS_
-     #To implement [1-Ho/He], likely in pegas, using genind
+####_Target stats: FIS, FIT, FST_
+     #convert from genind to loci, which is used by pegas
+     nancycatsloci<-genind2loci(nancycats)
+     #for loci
+     FSTloci<-Fst(nancycatsloci)
+     Fisloci <- FSTloci[ , c("Fis")]
+     Fitloci <- FSTloci[ , c("Fit")]
+     Fstloci <- FSTloci[ , c("Fst")]
+
+#for pops
+FSTpop<-Fst(nancycatsloci, pop = #column with pop information#)
+Fispop <- FSTpop[ , c("Fis")]
+Fitpop <- FSTpop[ , c("Fit")]
+Fstpop <- FSTpop[ , c("Fst")]
 ####_Target stats: Ne_
      #To implement
 
