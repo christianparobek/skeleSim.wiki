@@ -31,12 +31,11 @@
      Fisloci <- FSTloci[ , c("Fis")]
      Fitloci <- FSTloci[ , c("Fit")]
      Fstloci <- FSTloci[ , c("Fst")]
-
-#for pops
-FSTpop<-Fst(nancycatsloci, pop = #column with pop information#)
-Fispop <- FSTpop[ , c("Fis")]
-Fitpop <- FSTpop[ , c("Fit")]
-Fstpop <- FSTpop[ , c("Fst")]
+     #for pops
+     FSTpop<-Fst(nancycatsloci, pop = #column with pop information#)
+     Fispop <- FSTpop[ , c("Fis")]
+     Fitpop <- FSTpop[ , c("Fit")]
+     Fstpop <- FSTpop[ , c("Fst")]
 ####_Target stats: Ne_
      #To implement
 
