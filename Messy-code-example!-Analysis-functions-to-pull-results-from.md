@@ -7,14 +7,12 @@
 
 ##LOCUS
 #####_each calculated per locus and per population x locus_
-####_Target stats: num.alleles, allelic.richness, obs.He, exp.He, theta, percent.unique.alleles_ 
+####_Target stats: num.samples, num.alleles, allelic.richness, obs.He, exp.He, theta, percent.unique.alleles_ 
      smryLoci <- summarizeLoci(msats) 
      smryPop <- summarizeLoci(msats, by.strata = TRUE)           
 ####_Target stats: HWE.df, HWE.p.val_
      #using genind object
      hw.test(msats)
-####_Target stats: N_
-     #drawn from gtypes?
 ####_Target stats: num.private.alleles_
      #To implement
 ####_Target stats: mratio_
@@ -67,14 +65,12 @@
      FusFs(g)
 ####_Target stats: Taj.D, Taj.D.p.val_
      tajimasD(g)
-####_Target stats: num.haps, hap.richness, pct.unique.haps, Heterozygosity_
+####_Target stats: num.samples, num.haps, hap.richness, pct.unique.haps, Heterozygosity_
      smryLoci <- summary(g)
      smryPop <- summary(g, by.strata = TRUE)
 ####_Target stats: nucleotide.divergence, mean.pct.within_
      dA<-nucleotideDivergence(dloop)
      dA[[1]]$within
-####_Target stats: N_
-     #drawn from gtypes?
 ####_Target stats: num.private.haps_
      #To implement
 ####_Target stats: Ne_
