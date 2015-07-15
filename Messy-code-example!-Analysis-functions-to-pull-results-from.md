@@ -14,7 +14,18 @@
      #using genind object
      hw.test(msats)
 ####_Target stats: num.private.alleles_
-     #To implement
+     alleleFreqs <- alleleFreqs(msats, by.strata = TRUE)
+     by.loc <- sapply(alleleFreqs, function(loc) {
+     mat <- loc[, "freq", ]
+     rowSums(apply(mat, 1, function(r) {
+     result <- rep(FALSE, length(r))
+     if(sum(r > 0) == 1) result[r > 0] <- TRUE
+     result
+     }))
+     })
+     rownames(by.loc) <- strataNames(msats)
+     perLocus <- colSums(by.loc) #this has the number of alleles that are private per locus
+     t(by.loc) #the rows will be have the private alleles for each population by locus
 ####_Target stats: mratio_
      #Sean's code using genind object
 ####_Target stats: mratio.p.val_
