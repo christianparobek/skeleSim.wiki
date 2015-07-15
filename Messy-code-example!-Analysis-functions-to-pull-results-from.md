@@ -45,11 +45,11 @@
 #####_each calculated per locus and per population x locus_
 ####_Target stats: nucleotide.diversity_
      nucleotideDiversity(g)
-####_Target stats: Fu's F_
+####_Target stats: Fu.F, Fu.F.p.val_
      FusFs(g)
-####_Target stats: Tajima's D_
+####_Target stats: Taj.D, Taj.D.p.val_
      tajimasD(g)
-####_Target stats: num.haps, pct.unique.haps, Heterozygosity_
+####_Target stats: num.haps, hap.richness, pct.unique.haps, Heterozygosity_
      smryLoci <- summary(g)
      smryPop <- summary(g, by.strata = TRUE)
 ####_Target stats: nucleotide.divergence, mean.pct.within_
