@@ -1,6 +1,7 @@
-     library(strataG.devel)
-     library(adegenet)
-     library(pegas)
+     library("strataG.devel")
+     library("adegenet")
+     library("pegas")
+     library("hierfstat")
 
 #GENIND
 
@@ -51,8 +52,10 @@
 #####_calculated per locus and per population pair_
      sharedAlleles(msats)
 ####_Target stats: Chord.dist_
-#####_calculated per locus and per population pair_
-     #To implement 
+     nancycatshier <- genind2hierfstat(nancycats)#geind2hierfstat not working
+     chord.dist <- cfe.dist(nancycatshier,allloc=FALSE)
+     as.vector(chord.dist)#genetic distances among pairs 2-1, 3-1, 3-2,4-1,etc.
+     #to calculate for all loci separately, remove allloc=FALSE argument
 
 #MULTIDNA
 
