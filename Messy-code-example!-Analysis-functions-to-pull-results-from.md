@@ -1,64 +1,83 @@
-#Genotype data
-
-##GLOBAL
-####_Target stats: Chi2,D,Fst,F'st,Gst,G'st,G"st + p-values_
-ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE)     
-
-##POPULATION
-####_Target stats: allelic.richness, obs.He, exp.He, theta, unique.alleles_
-smry <- summarizeLoci(msats, by.strata = TRUE)        
+#GENIND
 
 ##LOCUS
-####_Target stats: no.alleles_
-smry <- summarizeLoci(msats)        
-####_Target stats: Hardy-Weinberg test chi^2, df, Pr(chi^2 >) per locus_
-library(pegas) _Using genind object_
+#####_each calculated per locus and per population x locus_
+####_Target stats: num.alleles, allelic.richness, obs.He, exp.He, theta, percent.unique.alleles 
+smryLoci <- summarizeLoci(msats) 
+
+smryPop <- summarizeLoci(msats, by.strata = TRUE)           
+####_Target stats: HWE.df, HWE.p.val_
+library(pegas) _using genind object_
 
 hw.test(msats)
+####_Target stats: N_
+?drawn from gtypes?
+####_Target stats: num.private.alleles_
+To implement
+####_Target stats: mratio_
+Sean's code_using genind object_
+####_Target stats: mratio.p.val_
+To implement
+####_Target stats: allelic.diversity_
+To implement [1-sum(freq^2)]
+####_Target stats: FIS_
+To implement [1-Ho/He] _likely in pegas, using genind_
+####_Target stats: Ne_
+To implement
+
+##GLOBAL
+####_Target stats: Chi2.p.val; and D,Fst,F'st,Gst,G'st,G"st + p.vals_
+ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE)     
 
 ##PAIRWISE
-####_Target stats: Chi2, D, Fst, F'st, Gst, G'st, G"st + p-values_
+####_Target stats: Chi2.p.val, D, Fst, F'st, Gst, G'st, G"st + p.vals_
 pws <- pairwiseTest(msats, nrep = 5,stat.list = list(statGst), quietly = TRUE)
 
 pws[1]$result
-####_Target stats: shared alleles_
+####_Target stats: shared.alleles.locus_
+#####_calculated per locus and per population pair_
 sharedAlleles(msats)
+####_Target stats: Chord.dist_
+#####_calculated per locus and per population pair_
+To implement 
 
 
-#Haplotype data
+#MULTIDNA
 
-##GLOBAL
-####_Target stats: Chi2, Fst, PHist + p-values_
-ovl <- overallTest(g, nrep = 5,stat.list = statList("chi2"), quietly = TRUE)
-
-##POPULATION
+##LOCUS
+#####_each calculated per locus and per population x locus_
 ####_Target stats: nucleotide.diversity_
 nucleotideDiversity(g)
 ####_Target stats: Fu's F_
 FusFs(g)
 ####_Target stats: Tajima's D_
 tajimasD(g)
-####_Target stats: num. alleles, pct.unique.alleles, Heterozygosity_
-smry <- summary(g, by.strata = TRUE)
-####_Target stats: nucleotide.divergence, Nei's dA mean.pct_
+####_Target stats: num.haps, pct.unique.haps, Heterozygosity_
+smryLoci <- summary(g)
+smryPop <- summary(g, by.strata = TRUE)
+####_Target stats: nucleotide.divergence, mean.pct.within_
 dA<-nucleotideDivergence(dloop)
 
-dA[[1]]$within
+     dA[[1]]$within
+####_Target stats: N_
+?drawn from gtypes?
+####_Target stats: num.private.haps_
+To implement
+####_Target stats: Ne_
+To implement
 
-##LOCUS
-####_Target stats: nucleotide.diversity_
-nucleotideDiversity(g)
-####_Target stats: num. haplotypes, Heterozygosity_
-smry <- summary(g)
+##GLOBAL
+####_Target stats: Chi2.p.val; and Fst, PHist + p.vals_
+ovl <- overallTest(g, nrep = 5,stat.list = statList("chi2"), quietly = TRUE)
 
 ##PAIRWISE
-####_Target stats: nucleotide.divergence, Nei's dA mean.pct_
+####_Target stats: dA, mean.pct.between_
 dA<-nucleotideDivergence(dloop)
 
-dA[[1]]$between
-####_Target stats: Chi2, Fst and PHIst_
+     dA[[1]]$between
+####_Target stats: Chi2.p.val; and Fst, PHist + p.vals_
 pws <- pairwiseTest(g, nrep = 5, stat.list = list(statGst), quietly = TRUE)
 
 pws[1]$result
-####_Target stats: shared.haplotypes(alleles)_
+####_Target stats: shared.haps.locus_
 sharedAlleles(g)
