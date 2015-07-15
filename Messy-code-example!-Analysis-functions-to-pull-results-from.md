@@ -6,23 +6,23 @@
      smryLoci <- summarizeLoci(msats) 
      smryPop <- summarizeLoci(msats, by.strata = TRUE)           
 ####_Target stats: HWE.df, HWE.p.val_
-#####_using genind object_
+     #using genind object
      library(pegas) 
      hw.test(msats)
 ####_Target stats: N_
-     ?drawn from gtypes?
+     #drawn from gtypes?
 ####_Target stats: num.private.alleles_
-     To implement
+     #To implement
 ####_Target stats: mratio_
-     Sean's code using genind object
+     #Sean's code using genind object
 ####_Target stats: mratio.p.val_
-     To implement
+     #To implement
 ####_Target stats: allelic.diversity_
-     To implement [1-sum(freq^2)]
+     #To implement [1-sum(freq^2)]
 ####_Target stats: FIS_
-     To implement [1-Ho/He], likely in pegas, using genind
+     #To implement [1-Ho/He], likely in pegas, using genind
 ####_Target stats: Ne_
-     To implement
+     #To implement
 
 ##GLOBAL
 ####_Target stats: Chi2.p.val; and D,Fst,F'st,Gst,G'st,G"st + p.vals_
@@ -37,7 +37,7 @@
      sharedAlleles(msats)
 ####_Target stats: Chord.dist_
 #####_calculated per locus and per population pair_
-     To implement 
+     #To implement 
 
 #MULTIDNA
 
@@ -56,11 +56,11 @@
      dA<-nucleotideDivergence(dloop)
      dA[[1]]$within
 ####_Target stats: N_
-     ?drawn from gtypes?
+     #drawn from gtypes?
 ####_Target stats: num.private.haps_
-     To implement
+     #To implement
 ####_Target stats: Ne_
-     To implement
+     #To implement
 
 ##GLOBAL
 ####_Target stats: Chi2.p.val; and Fst, PHist + p.vals_
