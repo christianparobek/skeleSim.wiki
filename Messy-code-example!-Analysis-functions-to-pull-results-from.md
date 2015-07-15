@@ -3,27 +3,26 @@
 ##LOCUS
 #####_each calculated per locus and per population x locus_
 ####_Target stats: num.alleles, allelic.richness, obs.He, exp.He, theta, percent.unique.alleles_ 
-smryLoci <- summarizeLoci(msats) 
-
-smryPop <- summarizeLoci(msats, by.strata = TRUE)           
+     smryLoci <- summarizeLoci(msats) 
+     smryPop <- summarizeLoci(msats, by.strata = TRUE)           
 ####_Target stats: HWE.df, HWE.p.val_
-library(pegas) _using genind object_
-
-hw.test(msats)
+#####_using genind object_
+     library(pegas) 
+     hw.test(msats)
 ####_Target stats: N_
-?drawn from gtypes?
+     ?drawn from gtypes?
 ####_Target stats: num.private.alleles_
-To implement
+     To implement
 ####_Target stats: mratio_
-Sean's code_using genind object_
+     Sean's code using genind object
 ####_Target stats: mratio.p.val_
-To implement
+     To implement
 ####_Target stats: allelic.diversity_
-To implement [1-sum(freq^2)]
+     To implement [1-sum(freq^2)]
 ####_Target stats: FIS_
-To implement [1-Ho/He] _likely in pegas, using genind_
+     To implement [1-Ho/He], likely in pegas, using genind
 ####_Target stats: Ne_
-To implement
+     To implement
 
 ##GLOBAL
 ####_Target stats: Chi2.p.val; and D,Fst,F'st,Gst,G'st,G"st + p.vals_
