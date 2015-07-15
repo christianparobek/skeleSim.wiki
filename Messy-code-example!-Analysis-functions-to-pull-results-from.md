@@ -83,7 +83,18 @@
      dA<-nucleotideDivergence(dloop)
      dA[[1]]$within
 ####_Target stats: num.private.haps_
-     #To implement
+     hapFreqs <- alleleFreqs(dloop.g, by.strata = TRUE)
+     by.loc <- sapply(hapFreqs, function(loc) {
+     mat <- loc[, "freq", ]
+     rowSums(apply(mat, 1, function(r) {
+     result <- rep(FALSE, length(r))
+     if(sum(r > 0) == 1) result[r > 0] <- TRUE
+     result
+     }))
+     })
+     rownames(by.loc) <- strataNames(dloop.g)
+     perLocus <- colSums(by.loc)#this has the number of haplotypes that are private per locus
+     t(by.loc)# the rows will be have the private haplotypes for each population by locus
 ####_Target stats: Ne_
      #To implement
 
