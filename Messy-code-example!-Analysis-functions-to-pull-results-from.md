@@ -26,57 +26,52 @@
 
 ##GLOBAL
 ####_Target stats: Chi2.p.val; and D,Fst,F'st,Gst,G'st,G"st + p.vals_
-ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE)     
+     ovl <- overallTest(msats, nrep = 5, stat.list = statList("chi2"), quietly = TRUE)     
 
 ##PAIRWISE
 ####_Target stats: Chi2.p.val, D, Fst, F'st, Gst, G'st, G"st + p.vals_
-pws <- pairwiseTest(msats, nrep = 5,stat.list = list(statGst), quietly = TRUE)
-
-pws[1]$result
+     pws <- pairwiseTest(msats, nrep = 5,stat.list = list(statGst), quietly = TRUE)
+     pws[1]$result
 ####_Target stats: shared.alleles.locus_
 #####_calculated per locus and per population pair_
-sharedAlleles(msats)
+     sharedAlleles(msats)
 ####_Target stats: Chord.dist_
 #####_calculated per locus and per population pair_
-To implement 
-
+     To implement 
 
 #MULTIDNA
 
 ##LOCUS
 #####_each calculated per locus and per population x locus_
 ####_Target stats: nucleotide.diversity_
-nucleotideDiversity(g)
+     nucleotideDiversity(g)
 ####_Target stats: Fu's F_
-FusFs(g)
+     FusFs(g)
 ####_Target stats: Tajima's D_
-tajimasD(g)
+     tajimasD(g)
 ####_Target stats: num.haps, pct.unique.haps, Heterozygosity_
-smryLoci <- summary(g)
-smryPop <- summary(g, by.strata = TRUE)
+     smryLoci <- summary(g)
+     smryPop <- summary(g, by.strata = TRUE)
 ####_Target stats: nucleotide.divergence, mean.pct.within_
-dA<-nucleotideDivergence(dloop)
-
+     dA<-nucleotideDivergence(dloop)
      dA[[1]]$within
 ####_Target stats: N_
-?drawn from gtypes?
+     ?drawn from gtypes?
 ####_Target stats: num.private.haps_
-To implement
+     To implement
 ####_Target stats: Ne_
-To implement
+     To implement
 
 ##GLOBAL
 ####_Target stats: Chi2.p.val; and Fst, PHist + p.vals_
-ovl <- overallTest(g, nrep = 5,stat.list = statList("chi2"), quietly = TRUE)
+     ovl <- overallTest(g, nrep = 5,stat.list = statList("chi2"), quietly = TRUE)
 
 ##PAIRWISE
 ####_Target stats: dA, mean.pct.between_
-dA<-nucleotideDivergence(dloop)
-
+     dA<-nucleotideDivergence(dloop)
      dA[[1]]$between
 ####_Target stats: Chi2.p.val; and Fst, PHist + p.vals_
-pws <- pairwiseTest(g, nrep = 5, stat.list = list(statGst), quietly = TRUE)
-
-pws[1]$result
+     pws <- pairwiseTest(g, nrep = 5, stat.list = list(statGst), quietly = TRUE)
+     pws[1]$result
 ####_Target stats: shared.haps.locus_
-sharedAlleles(g)
+     sharedAlleles(g)
