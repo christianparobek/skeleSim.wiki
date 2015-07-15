@@ -12,7 +12,6 @@
      smryPop <- summarizeLoci(msats, by.strata = TRUE)           
 ####_Target stats: HWE.df, HWE.p.val_
      #using genind object
-     library(pegas) 
      hw.test(msats)
 ####_Target stats: N_
      #drawn from gtypes?
@@ -52,9 +51,10 @@
 #####_calculated per locus and per population pair_
      sharedAlleles(msats)
 ####_Target stats: Chord.dist_
-     nancycatshier <- genind2hierfstat(nancycats)#geind2hierfstat not working
+     # convert genind to hierfstat loci format... which is not working at the moment
+     nancycatshier <- genind2hierfstat(nancycats)
      chord.dist <- cfe.dist(nancycatshier,allloc=FALSE)
-     as.vector(chord.dist)#genetic distances among pairs 2-1, 3-1, 3-2,4-1,etc.
+     as.vector(chord.dist)#genetic distances among pairs 2-1,3-1,3-2,4-1,etc.
      #to calculate for all loci separately, remove allloc=FALSE argument
 
 #MULTIDNA
