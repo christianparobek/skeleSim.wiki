@@ -31,7 +31,13 @@
 ####_Target stats: mratio.p.val_
      #To implement
 ####_Target stats: allelic.diversity_
-     #To implement [1-sum(freq^2)]
+     nancycats.g <- genind2gtypes(nancycats) #data as gtypes
+     loci <- nancycats.g@loci
+     n <- ncol(loci)
+     i <- loci[,1:n]
+     by.loc <- sapply(i, function(x) {
+     diversity(x)
+     })
 ####_Target stats: FIS, FIT, FST_
      #convert from genind to loci, which is used by pegas
      nancycatsloci<-genind2loci(nancycats)
