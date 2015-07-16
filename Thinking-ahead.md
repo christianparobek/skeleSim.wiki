@@ -15,3 +15,6 @@ Some 'unfinished business' from our NIMBioS meeting:
 * Enable the analysis of empirical user-contributed data alongside simulated data
 * Allow the user to specify starting conditions for the simulations, such as the distribution on genotypes
 * Development of a Shiny app to help users investigate and display results
+
+## Notes
+* Analysis functions will likely need to be tweaked as relevant packages are updated, see specifics [here](https://github.com/christianparobek/skeleSim/wiki/Development-of-analysis-functions)
