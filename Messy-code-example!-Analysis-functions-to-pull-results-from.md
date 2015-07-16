@@ -60,11 +60,9 @@
 #####_calculated per locus and per population pair_
      sharedAlleles(msats)
 ####_Target stats: Chord.dist_
-     # convert genind to hierfstat loci format... which is not working at the moment
-     nancycatshier <- genind2hierfstat(nancycats)
-     chord.dist <- cfe.dist(nancycatshier,allloc=FALSE)
-     as.vector(chord.dist)#genetic distances among pairs 2-1,3-1,3-2,4-1,etc.
-     #to calculate for all loci separately, remove allloc=FALSE argument
+     # convert genind to hierfstat loci format... 
+     nancycatshier <- hierfstat:::.genind2hierfstat(nancycats) #genind2hierfstat is a hidden function in hierfstat
+     chord.dist <- genet.dist(nancycatshier,diploid=TRUE,method="Dch")
 
 #MULTIDNA
 
