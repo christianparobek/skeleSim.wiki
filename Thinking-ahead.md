@@ -3,6 +3,7 @@ Some 'unfinished business' from our NIMBioS meeting:
 ## Thingys to implement
 * Offer the use the ability to save the simulations as genind/multiDNA objects
 * Offer analysis options: Locus and population summaries, Global summaries, Pairwise summaries
+* Pairwise analysis for multiDNA objects in StrataG.devel
 
 ## Potential extensions to the current skeleSim structure
 * Offer different mutation models to the user for the calculation of Nei's dA and PHIst
