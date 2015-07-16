@@ -1,0 +1,17 @@
+Some 'unfinished business' from our NIMBioS meeting:
+
+## Thingys to implement
+* Saving landscape object in RmetaSim
+* Offer the use the ability to save the simulations as genind/multiDNA objects
+* Offer analysis options: Locus and population summaries, Global summaries, Pairwise summaries
+* Offer different mutation models to the user for the calculation of Nei's dA and PHIst
+* Offer options for number of permutations for different analyses: 0, 100, 1000
+
+## Potential extensions to the current skeleSim structure
+* Offer linkage disequilibrium as an analysis
+* Offer different ways of estmating Ne. Look to multiNe package development, in particular: LDNe, HeNe, TemporalNe
+* Enable the ability to take temporal samples from the simulations
+* Introduce genotyping and sequencing error
+* Enable the analysis of empirical user-contributed data alongside simulated data
+* Allow the user to specify starting conditions for the simulations, such as the distribution on genotypes
+* Development of a Shiny app to help users investigate and display results
