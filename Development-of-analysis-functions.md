@@ -1,5 +1,7 @@
      library("strataG.devel") #development version from GitHub
+     library("swfscMisc") #development version from GitHub
      library("adegenet") #2.0
+     library("apex")
      library("pegas")
      library("hierfstat") #development version from GitHub
 
@@ -58,7 +60,7 @@
 #####_calculated per locus and per population pair_
      sharedAlleles(msats)
 ####_Target stats: Chord.dist_
-     # convert genind to hierfstat loci format... 
+     # convert genind to hierfstat loci format. This is currently a work-around, it will change 
      nancycatshier <- hierfstat:::.genind2hierfstat(nancycats) #genind2hierfstat is a hidden function in hierfstat
      chord.dist <- genet.dist(nancycatshier,diploid=TRUE,method="Dch")
 
