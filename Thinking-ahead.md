@@ -6,7 +6,7 @@ Some 'unfinished business' from our NIMBioS meeting:
 * Pairwise analysis for multiDNA objects in StrataG.devel
 
 ## Potential extensions to the current skeleSim structure
-* Offer different mutation models to the user for the calculation of Nei's dA and PHIst
+* Offer different mutation models to the user for the calculation of Nei's dA and PHIst; mutation models for microsatellite data (important for p-value for mratio); mutation rates for SNP data?
 * Offer options for number of permutations for different analyses: 0, 100, 1000
 * Saving landscape object in RmetaSim
 * Offer linkage disequilibrium as an analysis
