@@ -1,7 +1,7 @@
-     library("strataG.devel")
-     library("adegenet")
+     library("strataG.devel") #development version from GitHub
+     library("adegenet") #2.0
      library("pegas")
-     library("hierfstat")
+     library("hierfstat") #development version from GitHub
 
 #GENIND
 
