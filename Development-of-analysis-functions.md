@@ -1,4 +1,5 @@
-     library("strataG.devel") #development version from GitHub
+     #library("strataG.devel") #development version from GitHub
+     library("strataGdevel") #development version from GitHub
      library("swfscMisc") #development version from GitHub
      library("adegenet") #2.0
      library("apex")
