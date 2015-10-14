@@ -13,7 +13,8 @@ Some 'unfinished business' from our NIMBioS meeting:
 6. Use different mutation models
 7. Examples to go along with paper or just with vignette, real data? Vignette ready to go with publication?    
        a. Documentation for functions is behind shiny, will need vignettes more than a typical manual. CRAN ready will need documentation for everything.        
-       b. Rmd for starts of vignettes    
+       b. Rmd for starts of vignettes       
+8. Vignettes (Libby and Sean - need to split duties) will start filling them out. 
 
 
 
