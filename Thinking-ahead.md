@@ -1,3 +1,6 @@
+November 4th - Sean will write
+November 27th - All review and edit Sean's 'draft'
+
 Some 'unfinished business' from our NIMBioS meeting:
 
 ## Thingys to implement
