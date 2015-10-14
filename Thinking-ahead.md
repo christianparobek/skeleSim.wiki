@@ -1,5 +1,6 @@
-November 4th - Sean will write
-November 27th - All review and edit Sean's 'draft'
+November 4th - Sean will write    
+Wednesday, November 18th - Hangout 4pm EST     
+November 27th - All review and edit Sean's 'draft'      
 
 Some 'unfinished business' from our NIMBioS meeting:
 
