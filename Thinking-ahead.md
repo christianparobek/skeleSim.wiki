@@ -6,6 +6,8 @@ Some 'unfinished business' from our NIMBioS meeting:
 * Pairwise analysis for multiDNA objects in StrataG.devel
 * Method to collect data midway through a simulation
 * Method to determine nrep (ex pairwiseTest...)
+* Use different mutation models
+
 
 ## Potential extensions to the current skeleSim structure
 * Offer different mutation models to the user for the calculation of Nei's dA and PHIst; mutation models for microsatellite data (important for p-value for mratio); mutation rates for SNP data?
