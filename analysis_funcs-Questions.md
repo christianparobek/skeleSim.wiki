@@ -34,4 +34,19 @@ Using the woodmouse example:
     # to test analysis_funcs
     params@rep.sample <- x.g
     
+     > class(x.g)
+     [1] "gtypes"
+     attr(,"package")
+     [1] "strataG"
+     > inherits(x.g,"genind")
+     [1] FALSE
+     > inherits(x.g,"DNAbin")
+     [1] FALSE
+     > inherits(x.g,"gtypes")
+     [1] TRUE
+     > inherits(x.g,"multidna")
+     [1] FALSE
+
+In how can we identify this data type other than gtypes? It doesn't have a x.g$dna.seq but it only shows up as a gtypes object... 
+
 Line 44: I don't know why we have the if statement. We should create a gtypes first thing and only swap to a 'genind' for those analyses we need when we need it, right? 
