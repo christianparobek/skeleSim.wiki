@@ -34,4 +34,4 @@ Using the woodmouse example:
     # to test analysis_funcs
     params@rep.sample <- x.g
     
-
+Line 44: I don't know why we have the if statement. We should create a gtypes first thing and only swap to a 'genind' for those analyses we need when we need it, right? 
