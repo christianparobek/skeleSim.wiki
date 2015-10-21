@@ -34,17 +34,17 @@ Using the woodmouse example:
     # to test analysis_funcs
     params@rep.sample <- x.g
     
-     > class(x.g)
+     class(x.g)
      [1] "gtypes"
      attr(,"package")
      [1] "strataG"
-     > inherits(x.g,"genind")
+     inherits(x.g,"genind")
      [1] FALSE
-     > inherits(x.g,"DNAbin")
+     inherits(x.g,"DNAbin")
      [1] FALSE
-     > inherits(x.g,"gtypes")
+     inherits(x.g,"gtypes")
      [1] TRUE
-     > inherits(x.g,"multidna")
+     inherits(x.g,"multidna")
      [1] FALSE
 
 In how can we identify this data type other than gtypes? It doesn't have a x.g$dna.seq but it only shows up as a gtypes object... 
@@ -75,6 +75,6 @@ Line 44: I don't know why we have the if statement. We should create a gtypes fi
 
 
 But then when it's assigned to the S4 class object I get this error:   
-     > inherits(params@analysis.results$dna.seq, "multidna")
+     inherits(params@analysis.results$dna.seq, "multidna")
      Error in params@analysis.results$dna.seq : 
        $ operator not defined for this S4 class
