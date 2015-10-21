@@ -14,7 +14,11 @@
 
 * Is params@analysis.result$dna.seq always a 'multidna' object? Sometimes 'genind', correct? Do we need an if(inherits()) first?      
 We convert from multidna to gtypes at lines 253-260 and convert "sim.out" from DNAbin to to gtypes at lines 262-278. Also convert genind to gtypes lines 71-73    
- 1. What's "sim.out" and do we want these both much earlier? For "sim.out" we must have been referring to params@rep.result?    
+ 1. What's "sim.out" and do we want these both much earlier? For "sim.out" we must have been referring to params@rep.result?     
 
-
+* Line 67: changed  
+        if (class(params@analysis.results)=="multidna"){      
+to     
+        if (inherits(params@analysis.results,c("multidna","gtypes")))    
+but I think we've got the wrong slot in here. Or maybe not, I'm not sure...     
 
