@@ -49,4 +49,32 @@ Using the woodmouse example:
 
 In how can we identify this data type other than gtypes? It doesn't have a x.g$dna.seq but it only shows up as a gtypes object... 
 
-Line 44: I don't know why we have the if statement. We should create a gtypes first thing and only swap to a 'genind' for those analyses we need when we need it, right? 
+Line 44: I don't know why we have the if statement. We should create a gtypes first thing and only swap to a 'genind' for those analyses we need when we need it, right?    
+
+
+    # example to test
+    class(rep.result$dna.seq)
+    rep.result$dna.seq
+    genes <- rep.result[[2]]
+    #genes is a list
+    class(genes)
+    names(genes@dna) <- paste("gene", 1:length(genes@dna))
+    id <- genes@labels
+    df <- data.frame(id = id, strata = rep.result$strata, hap = id)
+    class(df)
+
+    test.g <- df2gtypes(df, 1) #, sequences = genes
+    class(test.g) # multiDNA to gtypes
+
+    class(rep.result)
+    inherits(rep.result, "DNAbin")
+    inherits(rep.result$dna.seq, "multidna")
+    inherits(rep.result, "gtypes")
+    # to test analysis_funcs
+    params@rep.sample <- rep.result    
+
+
+But then when it's assigned to the S4 class object I get this error:   
+     > inherits(params@analysis.results$dna.seq, "multidna")
+     Error in params@analysis.results$dna.seq : 
+       $ operator not defined for this S4 class
