@@ -12,7 +12,7 @@
      > inherits (rep.result, "mulitdna")     
      [1] FALSE                  
 
-* Is params@analysis.result$dna.seq always a 'multidna' object? Sometimes 'genind', correct? Do we need an if(inherits()) first?      
+* Is params@analysis.result$dna.seqs always a 'multidna' object? Sometimes 'genind', correct? Do we need an if(inherits()) first?      
 We convert from multidna to gtypes at lines 253-260 and convert "sim.out" from DNAbin to to gtypes at lines 262-278. Also convert genind to gtypes lines 71-73    
  1. What's "sim.out" and do we want these both much earlier? For "sim.out" we must have been referring to params@rep.result?     
 
@@ -47,14 +47,14 @@ Using the woodmouse example:
      inherits(x.g,"multidna")
      [1] FALSE
 
-In how can we identify this data type other than gtypes? It doesn't have a x.g$dna.seq but it only shows up as a gtypes object... 
+In how can we identify this data type other than gtypes? It doesn't have a x.g$dna.seqs but it only shows up as a gtypes object... 
 
 Line 44: I don't know why we have the if statement. We should create a gtypes first thing and only swap to a 'genind' for those analyses we need when we need it, right?    
 
 
     # example to test
-    class(rep.result$dna.seq)
-    rep.result$dna.seq
+    class(rep.result$dna.seqs)
+    rep.result$dna.seqs
     genes <- rep.result[[2]]
     #genes is a list
     class(genes)
