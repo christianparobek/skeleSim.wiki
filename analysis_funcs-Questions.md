@@ -26,5 +26,15 @@ to
 
 but I think we've got the wrong slot in here. Or maybe not, I'm not sure...    
 
+Using the woodmouse example:
+
+     data(woodmouse)
+     genes <- list(gene1=woodmouse[,1:500], gene2=woodmouse[,501:965])
+     x <- new("multidna", genes)
+     x.g <- sequence2gtypes(x)
+     strata(x.g) <- c("A", "B")
+
+    # to test analysis_funcs
+    params@rep.sample <- x.g
     
 
