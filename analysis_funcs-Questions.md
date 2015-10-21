@@ -1,5 +1,6 @@
 1. Format data   
 
+This is plural, "dna.seqs"
 * The 'rep.result' example:
       > class(rep.result$dna.seq)      
       [1] "multidna"      
