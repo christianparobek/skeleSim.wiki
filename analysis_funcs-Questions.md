@@ -17,8 +17,8 @@ We convert from multidna to gtypes at lines 253-260 and convert "sim.out" from D
  1. What's "sim.out" and do we want these both much earlier? For "sim.out" we must have been referring to params@rep.result?     
 
 * Line 67: changed  
-        if (class(params@analysis.results)=="multidna"){      
+     if (class(params@analysis.results)=="multidna"){      
 to     
-        if (inherits(params@analysis.results,c("multidna","gtypes")))    
+     if (inherits(params@analysis.results,c("multidna","gtypes")))    
 but I think we've got the wrong slot in here. Or maybe not, I'm not sure...     
 
