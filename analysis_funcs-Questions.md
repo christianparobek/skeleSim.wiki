@@ -20,13 +20,17 @@ line 21 needs to be rep.result, not analysis.result
 We convert from multidna to gtypes at lines 253-260 and convert "sim.out" from DNAbin to to gtypes at lines 262-278. Also convert genind to gtypes lines 71-73    
  1. What's "sim.out" and do we want these both much earlier? For "sim.out" we must have been referring to params@rep.result?     
 
-* Line 67: changed
+* Line 67: changed   
+
+just check genind true = multi allelic data, otherwise it's a list and we're just using the converted to gtypes
+analysis.results -> rep.result
 
      if (class(params@analysis.results)=="multidna"){    # to:   
      if (inherits(params@analysis.results,c("multidna","gtypes")))     
 
 but I think we've got the wrong slot in here. Or maybe not, I'm not sure...    
 
+Don't worry, rep.result will not come out as multidna
 Using the woodmouse example:
 
      data(woodmouse)
@@ -77,7 +81,7 @@ Line 44: I don't know why we have the if statement. We should create a gtypes fi
     # to test analysis_funcs
     params@rep.sample <- rep.result    
 
-
+because it's dna.seqs
 But then when it's assigned to the S4 class object I get this error:   
      inherits(params@analysis.results$dna.seq, "multidna")
      Error in params@analysis.results$dna.seq : 
