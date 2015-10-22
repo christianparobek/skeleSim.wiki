@@ -5,6 +5,8 @@
 
 3. Do we want to ask for the number of replicates (for overallTest and others) in the skeleSim object to put in the analysis_funcs function?
 
+4. How do I get to the number of genes in a gtypes object? I can get at the number of loci. I can get the number of genes through length(loci(gtypes)). Is there a better way? 
+
 
 Answered:     
 1. Format data   
