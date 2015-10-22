@@ -1,5 +1,7 @@
 1. Do we need to library() stuff within the analysis_funcs?
-    a. adegenet, strataG, swfscMisc, MASS, apex: any or all of these?
+    a. adegenet, strataG, swfscMisc, MASS, apex: any or all of these?     
+
+2. When I convert a genind to gtypes (using nancycats example) and then try to run overallTest(genind2gtypes(nancycats), quietly = TRUE) I get "R Session Aborted" R encountered a fatal error...session terminated...
  
 Answered:     
 1. Format data   
