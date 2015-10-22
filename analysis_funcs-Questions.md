@@ -1,4 +1,8 @@
-1. Format data   
+1. Do we need to library() stuff within the analysis_funcs?
+    a. adegenet, strataG, swfscMisc, MASS, apex: any or all of these?
+ 
+
+2. Format data   
 
 This is plural, "dna.seqs"
 * The 'rep.result' example:
