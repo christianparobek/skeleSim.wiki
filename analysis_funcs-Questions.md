@@ -4,6 +4,8 @@
 2. When I convert a genind to gtypes (using nancycats example) and then try to run overallTest(genind2gtypes(nancycats), quietly = TRUE) I get "R Session Aborted" R encountered a fatal error...session terminated...
 
 3. Do we want to ask for the number of replicates (for overallTest and others) in the skeleSim object to put in the analysis_funcs function?
+
+4. The number of loci in the rep.result example that Eric emailed out should have 20 loci, correct? And it has two genes. But the nLoc calls the number of genes. How can we get to the number of loci? 
  
 Answered:     
 1. Format data   
