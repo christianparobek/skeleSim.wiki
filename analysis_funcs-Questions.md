@@ -11,7 +11,7 @@ In our "overall_stats" function I could add a complete.cases() for the values to
      
    ii. We've got the same lapply twice, so I'll take out "mat" and keep the first "results.matrix" and run overall across both genes?    
 
-5. Why can't I access sequences from msats or from the rep.results? --OH! I never load dolph.seqs. Does the rep.result have no dummy sequences? 
+5. I need a multidna example with dna sequences please.     
 
 
 Answered:       
