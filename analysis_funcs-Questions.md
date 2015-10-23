@@ -1,3 +1,4 @@
+1. moved below       
 
 2. When I convert a genind to gtypes (using nancycats example) and then try to run overallTest(genind2gtypes(nancycats), quietly = TRUE) I get "R Session Aborted" R encountered a fatal error...session terminated...
 
