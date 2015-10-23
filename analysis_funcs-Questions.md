@@ -11,7 +11,7 @@ In our "overall_stats" function I could add a complete.cases() for the values to
      
    ii. We've got the same lapply twice, so I'll take out "mat" and keep the first "results.matrix" and run overall across both genes?    
 
-5. I need a multidna example with dna sequences please. If I use woodmouse from apex, this doesn't have strata? no populations? Can I make dummy strata for the 15 individuals? I could do something like strata <- rep(1:3, 5) ??           
+5. I need a multidna example with dna sequences please. If I use woodmouse from apex, this doesn't have strata? no populations? Can I make dummy strata for the 15 individuals? I could do something like strata <- rep(1:3, 5) ?? Creating a gtypes object from woodmouse works differently than from the rep.result example. There isn't a dna.seqs, there's dna. So we need a different method and way of identifying sequence data??               
 
 
 Answered:       
