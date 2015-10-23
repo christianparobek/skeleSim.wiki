@@ -4,7 +4,7 @@
 
 3. Do we want to ask for the number of replicates (for overallTest and others) in the skeleSim object to put in the analysis_funcs function?
 
-4. How do I get to the number of genes in a gtypes object? I can get at the number of loci. I can get the number of genes through length(loci(gtypes)). Is there a better way?    
+4. overallTest seems to repeat Fst instead of have PHIst. Shouldn't the last stat be PHIst?    
    i.  For multidna objects under global summaries do we mean "genes" when it says Loci and under genind global we should have n(genes) * (n(Loci) + 1)? Or am I thinking of genes and loci wrong? Lines 62-65 should be out (in analysis_funcs.R) and it should be closer to lines 73-80 (change them to just num_loci)?     
    ii. We've got the same lapply twice, so I'll take out "mat" and keep the first "results.matrix" and run overall across both genes?
 
@@ -15,7 +15,8 @@ Using stopifnot(require(strataG, pegas)) (two lines, don't know if I can list th
 * Do we need to library() stuff within the analysis_funcs?
     a. adegenet, strataG, swfscMisc, MASS, apex: any or all of these?    
    
-       
+* How do I get to the number of genes in a gtypes object? I can get at the number of loci. I can get the number of genes through length(loci(gtypes)). Is there a better way?    <- just do nLoc   
+        
 Format data   
 
 This is plural, "dna.seqs"
