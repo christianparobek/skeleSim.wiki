@@ -11,7 +11,7 @@ In our "overall_stats" function I could add a complete.cases() for the values to
      
    ii. We've got the same lapply twice, so I'll take out "mat" and keep the first "results.matrix" and run overall across both genes?    
 
-5. I need a multidna example with dna sequences please. If I use woodmouse from apex, this doesn't have strata? no populations?         
+5. I need a multidna example with dna sequences please. If I use woodmouse from apex, this doesn't have strata? no populations? Can I make dummy strata for the 15 individuals? I could do something like strata <- rep(1:3, 5) ??           
 
 
 Answered:       
