@@ -9,7 +9,9 @@ In our "overall_stats" function I could add a complete.cases() for the values to
              
    i.  For multidna objects under global summaries do we mean "genes" when it says Loci and under genind global we should have n(genes) * (n(Loci) + 1)? Or am I thinking of genes and loci wrong? Lines 62-65 should be out (in analysis_funcs.R) and it should be closer to lines 73-80 (change them to just num_loci)?     
      
-   ii. We've got the same lapply twice, so I'll take out "mat" and keep the first "results.matrix" and run overall across both genes?
+   ii. We've got the same lapply twice, so I'll take out "mat" and keep the first "results.matrix" and run overall across both genes?    
+
+5. Why can't I access sequences from msats or from the rep.results? --OH! I never load dolph.seqs. Does the rep.result have no dummy sequences? 
 
 
 Answered:       
