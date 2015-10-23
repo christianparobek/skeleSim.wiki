@@ -1,5 +1,3 @@
-1. Do we need to library() stuff within the analysis_funcs?
-    a. adegenet, strataG, swfscMisc, MASS, apex: any or all of these?     
 
 2. When I convert a genind to gtypes (using nancycats example) and then try to run overallTest(genind2gtypes(nancycats), quietly = TRUE) I get "R Session Aborted" R encountered a fatal error...session terminated...
 
@@ -10,8 +8,14 @@
    ii. We've got the same lapply twice, so I'll take out "mat" and keep the first "results.matrix" and run overall across both genes?
 
 
-Answered:     
-1. Format data   
+Answered:       
+      
+Using stopifnot(require(strataG, pegas)) (two lines, don't know if I can list them....)       
+* Do we need to library() stuff within the analysis_funcs?
+    a. adegenet, strataG, swfscMisc, MASS, apex: any or all of these?    
+   
+       
+Format data   
 
 This is plural, "dna.seqs"
 * The 'rep.result' example:
