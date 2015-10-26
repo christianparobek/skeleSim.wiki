@@ -13,26 +13,27 @@ In our "overall_stats" function I could add a complete.cases() for the values to
 
 5. For the multidna sequence example from woodmouse, it's different than the rep.result example Eric created. The woodmouse multigene example doesn't have $dna.seqs. Would we have something like woodmouse entered for params@rep.result? Do we need another formatting chunk? The woodmouse example isn't a list of DNAbin objects... Would params@rep.result ever already be a gtypes object?     
 
-6. Using woodmouse to x.g example    
-   
-      # multidna sequence example
-      data(woodmouse)
-      genes <- list(gene1=woodmouse[,1:500], gene2=woodmouse[,501:965])
-      x <- new("multidna", genes)
-      x.g <- sequence2gtypes(x)
-      strata(x.g) <- c("A", "B")
-      inherits(x.g, "gtypes")
+6. Using woodmouse to x.g example
 
-      params<- new("skeleSim.params")
-      params@analyses.requested<-c(Global=TRUE,Locus=TRUE,Pairwise=TRUE)
-      params@rep.result <- x.g
-      curr_scn<-1
-      curr_rep<-1
-      num_loci <- nLoc(x.g)
-      num_reps <- 5
-      num_pops <- nStrata(x.g)     
-     
-Running `fusFs(results_gtype[,"gene2",])` gives me a warning about     
+     # multidna sequence example
+     data(woodmouse)
+     genes <- list(gene1=woodmouse[,1:500], gene2=woodmouse[,501:965])
+     x <- new("multidna", genes)
+     x.g <- sequence2gtypes(x)
+     strata(x.g) <- c("A", "B")
+     inherits(x.g, "gtypes")
+
+     params<- new("skeleSim.params")
+     params@analyses.requested<-c(Global=TRUE,Locus=TRUE,Pairwise=TRUE)
+     params@rep.result <- x.g
+     curr_scn<-1
+     curr_rep<-1
+     num_loci <- nLoc(x.g)
+     num_reps <- 5
+     num_pops <- nStrata(x.g)    
+
+ 
+     Running `fusFs(results_gtype[,"gene2",])` gives me a warning about     
 "Warning: Fewer than 2 sequences have ambiguities (N's). Can't assign haplotypes. NULL returned.     
 Error in array(x, c(length(x), 1L), if (!is.null(names(x))) list(names(x),  :     
   'data' must be of a vector type, was 'NULL'  
