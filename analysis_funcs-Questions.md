@@ -13,7 +13,8 @@ In our "overall_stats" function I could add a complete.cases() for the values to
 
 5. For the multidna sequence example from woodmouse, it's different than the rep.result example Eric created. The woodmouse multigene example doesn't have $dna.seqs. Would we have something like woodmouse entered for params@rep.result? Do we need another formatting chunk? The woodmouse example isn't a list of DNAbin objects... Would params@rep.result ever already be a gtypes object?     
 
-6. Using woodmouse to x.g example   
+6. Using woodmouse to x.g example    
+   
       # multidna sequence example
       data(woodmouse)
       genes <- list(gene1=woodmouse[,1:500], gene2=woodmouse[,501:965])
