@@ -11,7 +11,7 @@ In our "overall_stats" function I could add a complete.cases() for the values to
      
    ii. We've got the same lapply twice, so I'll take out "mat" and keep the first "results.matrix" and run overall across both genes?     
 
-5. For the multidna sequence example from woodmouse, it's different than the rep.result example Eric created. The woodmouse multigene example doesn't have $dna.seqs. Would we have something like woodmouse entered for params@rep.result? Do we need another formatting chunk? The woodmouse example isn't a list of DNAbin objects...    
+5. For the multidna sequence example from woodmouse, it's different than the rep.result example Eric created. The woodmouse multigene example doesn't have $dna.seqs. Would we have something like woodmouse entered for params@rep.result? Do we need another formatting chunk? The woodmouse example isn't a list of DNAbin objects... Would params@rep.result ever already be a gtypes object?    
       
 
       
