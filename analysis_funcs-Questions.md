@@ -15,6 +15,8 @@ In our "overall_stats" function I could add a complete.cases() for the values to
 
 6. Using woodmouse to x.g example
 
+
+
      # multidna sequence example
      data(woodmouse)
      genes <- list(gene1=woodmouse[,1:500], gene2=woodmouse[,501:965])
