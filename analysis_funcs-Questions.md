@@ -17,25 +17,25 @@ In our "overall_stats" function I could add a complete.cases() for the values to
 
 
 
-     # multidna sequence example
-     data(woodmouse)
-     genes <- list(gene1=woodmouse[,1:500], gene2=woodmouse[,501:965])
-     x <- new("multidna", genes)
-     x.g <- sequence2gtypes(x)
-     strata(x.g) <- c("A", "B")
-     inherits(x.g, "gtypes")
+    # multidna sequence example
+    data(woodmouse)
+    genes <- list(gene1=woodmouse[,1:500], gene2=woodmouse[,501:965])
+    x <- new("multidna", genes)
+    x.g <- sequence2gtypes(x)
+    strata(x.g) <- c("A", "B")
+    inherits(x.g, "gtypes")
 
-     params<- new("skeleSim.params")
-     params@analyses.requested<-c(Global=TRUE,Locus=TRUE,Pairwise=TRUE)
-     params@rep.result <- x.g
-     curr_scn<-1
-     curr_rep<-1
-     num_loci <- nLoc(x.g)
-     num_reps <- 5
-     num_pops <- nStrata(x.g)    
+    params<- new("skeleSim.params")
+    params@analyses.requested<-c(Global=TRUE,Locus=TRUE,Pairwise=TRUE)
+    params@rep.result <- x.g
+    curr_scn<-1
+    curr_rep<-1
+    num_loci <- nLoc(x.g)
+    num_reps <- 5
+    num_pops <- nStrata(x.g)    
 
  
-     Running `fusFs(results_gtype[,"gene2",])` gives me a warning about     
+Running `fusFs(results_gtype[,"gene2",])` gives me a warning about     
 "Warning: Fewer than 2 sequences have ambiguities (N's). Can't assign haplotypes. NULL returned.     
 Error in array(x, c(length(x), 1L), if (!is.null(names(x))) list(names(x),  :     
   'data' must be of a vector type, was 'NULL'  
