@@ -15,6 +15,8 @@ In our "overall_stats" function I could add a complete.cases() for the values to
 
 6. Using woodmouse to x.g example      
 
+multigene example     
+
 
     data(woodmouse)
     genes <- list(gene1=woodmouse[,1:500], gene2=woodmouse[,501:965])
@@ -38,7 +40,7 @@ Running `fusFs(results_gtype[,"gene2",])` gives me a warning about
 Error in array(x, c(length(x), 1L), if (!is.null(names(x))) list(names(x),  :     
   'data' must be of a vector type, was 'NULL'  
       
-1. I don't know what the result of per locus `summary(results_gtype)` should be. I can't get a result from `$locus.smry`
+7. I don't know what the result of per locus `summary(results_gtype)` should be. I can't get a result from `$locus.smry`
 
       
 
