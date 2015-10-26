@@ -38,8 +38,8 @@ multigene example
 Running `fusFs(results_gtype[,"gene2",])` gives me a warning about     
 "Warning: Fewer than 2 sequences have ambiguities (N's). Can't assign haplotypes. NULL returned.     
 Error in array(x, c(length(x), 1L), if (!is.null(names(x))) list(names(x),  :     
-  'data' must be of a vector type, was 'NULL'  
-      
+  'data' must be of a vector type, was 'NULL'    
+
 7. I don't know what the result of per locus `summary(results_gtype)` should be. I can't get a result from `$locus.smry`
 
       
