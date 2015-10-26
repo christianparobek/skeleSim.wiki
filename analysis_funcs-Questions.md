@@ -1,7 +1,3 @@
-1. moved below       
-
-2. When I convert a genind to gtypes (using nancycats example) and then try to run overallTest(genind2gtypes(nancycats), quietly = TRUE) I get "R Session Aborted" R encountered a fatal error...session terminated...
-
 3. Do we want to ask for the number of replicates (for overallTest and others) in the skeleSim object to put in the analysis_funcs function?
 
 4. overallTest seems to repeat Fst instead of having PHIst. Shouldn't the last stat be PHIst?     
