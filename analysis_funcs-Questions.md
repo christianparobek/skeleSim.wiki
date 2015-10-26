@@ -44,6 +44,8 @@ Error in array(x, c(length(x), 1L), if (!is.null(names(x))) list(names(x),  :
 
       
 
+***
+
 Answered:       
       
 Using stopifnot(require(strataG, pegas)) (two lines, don't know if I can list them....)       
