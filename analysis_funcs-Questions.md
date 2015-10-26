@@ -11,7 +11,30 @@ In our "overall_stats" function I could add a complete.cases() for the values to
      
    ii. We've got the same lapply twice, so I'll take out "mat" and keep the first "results.matrix" and run overall across both genes?     
 
-5. For the multidna sequence example from woodmouse, it's different than the rep.result example Eric created. The woodmouse multigene example doesn't have $dna.seqs. Would we have something like woodmouse entered for params@rep.result? Do we need another formatting chunk? The woodmouse example isn't a list of DNAbin objects... Would params@rep.result ever already be a gtypes object?    
+5. For the multidna sequence example from woodmouse, it's different than the rep.result example Eric created. The woodmouse multigene example doesn't have $dna.seqs. Would we have something like woodmouse entered for params@rep.result? Do we need another formatting chunk? The woodmouse example isn't a list of DNAbin objects... Would params@rep.result ever already be a gtypes object?     
+
+6. Using woodmouse to x.g example   
+      # multidna sequence example
+      data(woodmouse)
+      genes <- list(gene1=woodmouse[,1:500], gene2=woodmouse[,501:965])
+      x <- new("multidna", genes)
+      x.g <- sequence2gtypes(x)
+      strata(x.g) <- c("A", "B")
+      inherits(x.g, "gtypes")
+
+      params<- new("skeleSim.params")
+      params@analyses.requested<-c(Global=TRUE,Locus=TRUE,Pairwise=TRUE)
+      params@rep.result <- x.g
+      curr_scn<-1
+      curr_rep<-1
+      num_loci <- nLoc(x.g)
+      num_reps <- 5
+      num_pops <- nStrata(x.g)     
+     
+Running `fusFs(results_gtype[,"gene2",])` gives me a warning about     
+"Warning: Fewer than 2 sequences have ambiguities (N's). Can't assign haplotypes. NULL returned.     
+Error in array(x, c(length(x), 1L), if (!is.null(names(x))) list(names(x),  :     
+  'data' must be of a vector type, was 'NULL'  
       
 
       
@@ -19,10 +42,10 @@ In our "overall_stats" function I could add a complete.cases() for the values to
 Answered:       
       
 Using stopifnot(require(strataG, pegas)) (two lines, don't know if I can list them....)       
-* Do we need to library() stuff within the analysis_funcs?
+* Do we need to `library()` stuff within the analysis_funcs?
     a. adegenet, strataG, swfscMisc, MASS, apex: any or all of these?    
    
-* How do I get to the number of genes in a gtypes object? I can get at the number of loci. I can get the number of genes through length(loci(gtypes)). Is there a better way?    <- just do nLoc   
+* How do I get to the number of genes in a gtypes object? I can get at the number of loci. I can get the number of genes through `length(loci(gtypes))`. Is there a better way?    <- just do nLoc   
         
 Format data   
 
@@ -42,7 +65,7 @@ This is plural, "dna.seqs"
 rep.result is either a genind or like rep.result    
 first test inherits rep.result, "genind" 
 line 21 needs to be rep.result, not analysis.result
-* Is params@analysis.result$dna.seqs always a 'multidna' object? Sometimes 'genind', correct? Do we need an if(inherits()) first?      
+* Is `params@analysis.result$dna.seqs` always a 'multidna' object? Sometimes 'genind', correct? Do we need an if(inherits()) first?      
 We convert from multidna to gtypes at lines 253-260 and convert "sim.out" from DNAbin to to gtypes at lines 262-278. Also convert genind to gtypes lines 71-73    
  1. What's "sim.out" and do we want these both much earlier? For "sim.out" we must have been referring to params@rep.result?     
 
