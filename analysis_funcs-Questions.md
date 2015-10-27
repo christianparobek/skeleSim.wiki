@@ -12,6 +12,16 @@ In our `overall_stats()` function I added a `complete.cases()` for the values to
     
 What's going on?   
          
+    params<- new("skeleSim.params")
+    params@analyses.requested<-c(Global=TRUE,Locus=TRUE,Pairwise=TRUE)
+    data(nancycats)
+    params@rep.result <- nancycats
+    curr_scn<-1
+    curr_rep<-1
+    num_loci <- nLoc(nancycats)
+    num_reps <- 5
+    num_pops <- nPop(nancycats)
+    results_gtype<-genind2gtypes(params@rep.result)
     r.m <- lapply(locNames(results_gtype), function (l){
     gtypes_this_loc<-results_gtype[,l,]
     overall_stats(gtypes_this_loc)
