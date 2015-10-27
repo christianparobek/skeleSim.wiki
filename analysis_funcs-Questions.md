@@ -1,9 +1,9 @@
 3. Do we want to ask for the number of replicates (for overallTest and others) in the skeleSim object to put in the analysis_funcs function?
 
 4. overallTest seems to repeat Fst instead of having PHIst. Shouldn't the last stat be PHIst?     
-In our "overall_stats" function I could add a complete.cases() for the values to get down to just Chi2, Fst, and PHIst or should we just leave everything in?      
+In our `overall_stats()` function I added a `complete.cases()` for the values to get down to just Chi2, Fst, and PHIst to not leave everything in. Good?      
              
-   i.  For multidna objects under global summaries do we mean "genes" when it says Loci and under genind global we should have n(genes) * (n(Loci) + 1)? Or am I thinking of genes and loci wrong? Lines 62-65 should be out (in analysis_funcs.R) and it should be closer to lines 73-80 (change them to just num_loci)?        
+   i.  For multidna objects under global summaries do we mean "genes" when it says Loci and under genind global we should have `n(genes) * (n(Loci) + 1)`? Or am I thinking of genes and loci wrong?        
             
    ii. Run overall_stats across both genes?     
 
