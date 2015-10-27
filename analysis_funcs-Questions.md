@@ -25,7 +25,10 @@ What's going on?
     r.m <- lapply(locNames(results_gtype), function (l){
     gtypes_this_loc<-results_gtype[,l,]
     overall_stats(gtypes_this_loc)
-    })      
+    })     
+      
+Maybe just need to remove the strata with NA or remove the locus with NAs? Will any input data have NAs?    
+      
     
 
 5. For the multidna sequence example from woodmouse, it's different than the rep.result example Eric created. The woodmouse multigene example doesn't have $dna.seqs. Would we have something like woodmouse entered for params@rep.result? Do we need another formatting chunk? The woodmouse example isn't a list of DNAbin objects... Would params@rep.result ever already be a gtypes object? Or would we have a list of sequences so we'd need `new("multidna", list(genes))` and use `sequence2gtypes(new("multidna"..))`? What would distinguish a list of sequences from the others?        
