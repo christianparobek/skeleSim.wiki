@@ -6,6 +6,14 @@ In our `overall_stats()` function I added a `complete.cases()` for the values to
    i.  For multidna objects under global summaries do we mean "genes" when it says Loci and under genind global we should have `n(genes) * (n(Loci) + 1)`? Or am I thinking of genes and loci wrong?        
             
    ii. Run overall_stats across both genes?     
+   
+   iii. For a genind object trying to do `overall_stats()` that calls `overallTest()` gives me the error `in .local(x, i, j, ..., drop = drop) : no loci selected `    
+What's going on?      
+    r.m <- lapply(locNames(results_gtype), function (l){
+    gtypes_this_loc<-results_gtype[,l,]
+    overall_stats(gtypes_this_loc)
+    })      
+ 
 
 5. For the multidna sequence example from woodmouse, it's different than the rep.result example Eric created. The woodmouse multigene example doesn't have $dna.seqs. Would we have something like woodmouse entered for params@rep.result? Do we need another formatting chunk? The woodmouse example isn't a list of DNAbin objects... Would params@rep.result ever already be a gtypes object? Or would we have a list of sequences so we'd need `new("multidna", list(genes))` and use `sequence2gtypes(new("multidna"..))`? What would distinguish a list of sequences from the others?        
 
