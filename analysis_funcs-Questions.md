@@ -7,7 +7,9 @@ In our `overall_stats()` function I added a `complete.cases()` for the values to
             
    ii. Run overall_stats across both genes?     
    
-   iii. For a genind object trying to do `overall_stats()` that calls `overallTest()` gives me the error `in .local(x, i, j, ..., drop = drop) : no loci selected `    
+   iii. For a genind object trying to do `overall_stats()` that calls `overallTest()` gives me the error `in .local(x, i, j, ..., drop = drop) : no loci selected `   
+     
+    
 What's going on?   
          
     r.m <- lapply(locNames(results_gtype), function (l){
