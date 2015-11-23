@@ -18,6 +18,14 @@ Links to specific pages...
 
 [Telecon 07](https://github.com/christianparobek/skeleSim/wiki/Telecon-07)
 
+[Telecon 08](https://github.com/christianparobek/skeleSim/wiki/Telecon-08)
+
+[Telecon 09](https://github.com/christianparobek/skeleSim/wiki/Telecon-09)
+
+[Telecon 10](https://github.com/christianparobek/skeleSim/wiki/Telecon-10)
+
+[Telecon 11](https://github.com/christianparobek/skeleSim/wiki/Telecon-11)
+
 [Telecon 12](https://github.com/christianparobek/skeleSim/wiki/Telecon-12)
 
 [Skelesim outline with process- Eric](https://github.com/christianparobek/skeleSim/wiki/skeleSim-Outline)
