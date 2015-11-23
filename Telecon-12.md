@@ -1,3 +1,4 @@
+Date:  Nov 23, 2015
 In attendance: Michelle, Christian, Allan, Sean
 
 Mostly discussion of the manuscript.  We each signed up for sections and tasks.  
