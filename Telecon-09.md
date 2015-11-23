@@ -1,4 +1,5 @@
 Present: Alan, Christian, Michelle, Eric
+Date: 2015_08_20
 
 * Eric out for 4 weeks (incommunicado for 3 weeks)
 * Alan busy for about 2 weeks
