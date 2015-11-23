@@ -1,3 +1,6 @@
+Date: 2015_11_11
+Present:
+
 ### Shiny app update
 * matrices now implemented with shinyIncubator - Alan will check on licensing requirements
 * Christian and Alan to work on input parameter holes
