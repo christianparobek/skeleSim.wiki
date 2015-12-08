@@ -7,6 +7,7 @@ Mostly discussion of the manuscript.  We each signed up for sections and tasks.
 -Discussion of what to include in terms of features of skelesim/ fastsimcoal (to work on a table).  
 -Decided not to do complete benchmarking (e.g. run time scales with..) but to do time estimates
 -Allan signed up to make a flowchart showing the steps in a normal simulation project (could use NR Genetics paper one of figures as a start), and how skelesim will streamline someone right through these.  Could put X's or something to show traditional trouble spots for users
+
 -Christian will read through MM of papers that have been published to see what we are missing on software note
 -Allan will add in text on package dependencies
 
