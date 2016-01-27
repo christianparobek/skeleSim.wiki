@@ -1,6 +1,6 @@
-Please add any examples where you think null model construction using simulators would help access a research question of broad interest (or niche interest). Already published datasets and examples might be useful. Suitable examples will be used in a vignette to help showcase SkeleSim.
+### Please add any examples where you think null model construction using simulators would help access a research question of broad interest (or niche interest). Already published datasets and examples might be useful. Suitable examples will be used in a vignette to help showcase SkeleSim.### 
 
-_Insert potential examples here___
+_Insert potential examples here_
 
 Other utilities of SkeleSim could include power analysis and performance analysis, for example:
 
