@@ -1,1 +1,1 @@
-F-statisctics Manhattan Plots from [the Molecular Ecologist](http://www.molecularecologist.com/2015/03/f-statistics-manhattan-plots-in-r/)
+F-statistics Manhattan Plots from [the Molecular Ecologist](http://www.molecularecologist.com/2015/03/f-statistics-manhattan-plots-in-r/)
