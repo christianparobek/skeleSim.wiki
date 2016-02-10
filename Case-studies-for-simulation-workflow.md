@@ -7,10 +7,15 @@ Other utilities of SkeleSim could include power analysis and performance analysi
 ****Example 1 (Sean):**** 
 
 Objective: To plan the best sampling effort in terms of number of markers or number of samples, for a future population genetic study.  The best sampling effort is one that ensures you detect the effect or process you are interested in.  This is also called power analysis- a thorough introduction to this topic can be found at this website.
+
 In a common example, we want to infer demographic change from a genetic dataset.  Specifically, we want to conclude, did a species undergo a recent population decline?  This may be detected in a variety of ways but one simple way is the M-ratio.  The M-ratio is a genetic statistic calculated as (number of occupied allelic states/ total number of possible states), and is typically for microsatellites.  Low values of this ratio indicate a recent bottleneck, as described in Garza and Williamson (2001).
+
 So, we want to compare the power of different sampling strategies (different number of markers and different number of samples) to detect a bottleneck using a simple statistic (M ratio).  We want to say, for example, 10 markers have a 90% chance of detecting a bottleneck of a given size.  In the end, the goal is to identify a sampling strategy that has sufficiently high power for this type of study, but not to waste sampling effort (not to sample TOO much).  As described in Hoban et al (2013 Methods in Ecol & Evol), I used simulations to test a variety of sampling strategies. 
+
 To use skelesim to test different sampling strategies, you will want to simulate different demographic histories (different sizes of bottlenecks) as well as different sampling strategies and number of molecular markers.  For example, you may simulate three severities of bottleneck: from a historic size of 50 000 to 500, from a historic size of 10 000 to 500, and from a historic size of 2 000 to 500.  You may simulate (and thus test the power of) genotyping 5, 10, or 20 microsatellites.  Each combination of ‘number of markers’ and ‘population demographic history’ is referred to as a ‘scenario.’  For this kind of study (planning sampling strategy), you may want to simulate many scenarios.
+
 Skelesim will allow you to easily create genetic datasets under these conditions.  It will also summarize the datasets under each scenario with genetic statistics like the M ratio.  You can thus see what M ratio would result from these different bottlenecks, when genotyping is done with a certain number of markers.  You can calculate the mean M ratio as well as the variance, for each scenario.
+
 In Hoban et al (2013 Methods in Ecol & Evol), I found that, for species with different sizes bottlenecks (specifically European bison and Iberian lynx), very different M ratios would develop, and that different sampling strategies were appropriate.  In particular, weaker bottlenecks (less severe population size reductions) would require higher sampling efforts.
 
 
