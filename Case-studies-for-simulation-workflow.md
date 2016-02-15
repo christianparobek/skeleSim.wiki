@@ -2,6 +2,12 @@
 
 _Insert potential examples here_
 
+****Overall instructions: getting started**** 
+
+Skelesim involves several steps of operation.  First you will perform some basic setup tasks like file naming, choosing a simulator, etc.  To get started...
+
+(text to write)
+
 Other utilities of SkeleSim could include power analysis and performance analysis, for example:
 
 ****Example 1 (Sean):**** 
