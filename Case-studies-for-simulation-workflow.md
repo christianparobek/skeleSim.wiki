@@ -4,13 +4,24 @@ _Insert potential examples here_
 
 ****Overall instructions: getting started**** 
 
-Skelesim involves several steps of operation.  First you will perform some basic setup tasks like file naming, choosing a simulator, etc.  To get started...
+Skelesim involves several steps of operation.  First you will perform some basic setup tasks like file naming, choosing a simulator.  Then you will define your first scenario.  Then you will define your second scenario, up to as many scenarios as you would like.  Each step occurs through a GUI interface.  At any time you can also see "under the hood" by looking at the skeleSim object, which has all parameters of all scenarios (and more).
 
-(text to write)
-
-Other utilities of SkeleSim could include power analysis and performance analysis, for example:
+The following text will walk you through two examples: forecasting outcomes and power analysis.
 
 ****Example 1 (Sean):**** 
+
+Objective: To create a forecast of possible outcomes for a population of interest, such as a rare species.  This species has already been genotyped at its current state, and managers would like to know what will happen to the population in 50 years, if no management action is taken or if management is taken to connect this population to another population.  You will want to compare number of alleles that exist in your population under each of these actions: no action, and reconnecting populations.
+
+Because we have a current genetic dataset for the population(s), we want to simulate forward in time (forward in time is the only way to use current genetic data to start the simulation).
+
+The skeleSim interface has multiple tabs.  You will want to go through all the tabs in order to define your simulation parameters.  The first tab "Actions" is mostly for if you are ready to run your simulations (not yet!) or if you have already run some scenarios and want to add a new, different scenario, so you want to upload an existing skeleSim object (nope, not yet).
+
+The first thing to do is to click on "Intro Questions".  This is to help you decide whether to use a forward in time or coalescent approach.  You already know you want a forward in time simulation, so move on to "General Conf".
+
+
+
+
+****Example 2 (Sean):**** 
 
 Objective: To plan the best sampling effort in terms of number of markers or number of samples, for a future population genetic study.  The best sampling effort is one that ensures you detect the effect or process you are interested in.  This is also called power analysis- a thorough introduction to this topic can be found at [this website](http://documents.software.dell.com/Statistics/Textbook/Power-Analysis).
 
