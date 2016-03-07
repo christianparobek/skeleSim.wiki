@@ -22,6 +22,7 @@ Next go to the tab "Scenario Conf".  This is where most of your simulation param
 
 Our simulation is going to be for two disconnected populations that may or may not get connected via management.  So choose "2" for number of populations.  You can see that as you increase the number of populations, more text boxes open on the right- as you add more populations you have to define each population size.  Choose your population sizes and sample sizes.  Let's make one population big (2000) and one small (100).  And we can take 20 samples from each.
 
+Now click on "Among population migration rate".
 
 
 
