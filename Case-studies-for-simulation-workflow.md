@@ -65,7 +65,7 @@ Now go back to the "Current ssClass" tab at the top and look over the parameters
 
 
 
-****Example 2 (Sean):**** 
+<center><h1>***Example 2 (CHOOSING SAMPLE SIZE):*** </h1></center>
 
 Objective: To plan the best sampling effort in terms of number of markers or number of samples, for a future population genetic study.  The best sampling effort is one that ensures you detect the effect or process you are interested in.  This is also called power analysis- a thorough introduction to this topic can be found at [this website](http://documents.software.dell.com/Statistics/Textbook/Power-Analysis).
 
