@@ -4,7 +4,11 @@
 
 Skelesim involves several steps of operation.  First you will perform some basic setup tasks like file naming, choosing a simulator.  Then you will define your first scenario.  Then you will define your second scenario, up to as many scenarios as you would like.  Each step occurs through a GUI interface.  At any time you can also see "under the hood" by looking at the skeleSim object, which has all parameters of all scenarios (and more).
 
-The following text will walk you through two examples: forecasting outcomes and power analysis.
+The following text will walk you through two examples: 
+
+1. forecasting outcomes
+2. power analysis.
+
 
 ****Example 1 (Sean):**** 
 
@@ -12,17 +16,19 @@ The following text will walk you through two examples: forecasting outcomes and 
 
 Because we have a current genetic dataset for the population(s), we want to simulate forward in time (forward in time is the only way to use current genetic data to start the simulation).
 
-The skeleSim interface has multiple tabs.  You will want to go through all the tabs in order to define your simulation parameters.  The first tab "Actions" is mostly for if you are ready to run your simulations (not yet!) or if you have already run some scenarios and want to add a new, different scenario, so you want to upload an existing skeleSim object (nope, not yet).  These other actions will be covered later.
+The skeleSim interface has multiple tabs.  You will usually need to go through all the tabs in order to define your simulation parameters.  
+
+**Action tab- saving and loading.  **The first tab "Actions" is mostly for if you are ready to run your simulations (not yet!) or if you have already run some scenarios and want to add a new, different scenario, so you want to upload an existing skeleSim object (nope, not yet).  These other actions will be covered later.
 
 ![ACTION TAB IMAGE]( https://github.com/christianparobek/skeleSim/doc/action-tab.png )
 
 The first thing to do is to click on "Intro Questions".  This tab is to help you decide whether to use a forward in time or coalescent approach.  CONSIDERING DELETING THIS TAB
 
-You already know you want a forward in time simulation, so move on to "General Conf".  Under here, you name your project.  This should distinguish this project from any other simulation projects you are working on (such as species name, objective, etc).  We'll call this one "Connect_or_not".  Then you choose the number of simulation rep(licates).  The more you run, the longer it takes.  For a first pass, you might run 100.  For more refined estimates you might run 1 000.  Last you choose which analyses you will run (see text explaining the Analyses).  For now, you can check each box.  Lastly, name the directory that you want simulations to run in.  This directory might include already genotyped files, previously saved results, or other related files.  Notice that when you change this, and some other parameters in skeleSim, you see immediate feedback on the right part of the screen.
+**General Conf Tab: General parameters of skelesim.  **You already know you want a forward in time simulation, so move on to "General Conf".  Under here, you name your project.  This should distinguish this project from any other simulation projects you are working on (such as species name, objective, etc).  We'll call this one "Connect_or_not".  Then you choose the number of simulation rep(licates).  The more you run, the longer it takes.  For a first pass, you might run 100.  For more refined estimates you might run 1 000.  Last you choose which analyses you will run (see text explaining the Analyses).  For now, you can check each box.  Lastly, name the directory that you want simulations to run in.  This directory might include already genotyped files, previously saved results, or other related files.  Notice that when you change this, and some other parameters in skeleSim, you see immediate feedback on the right part of the screen.
 
 ![ACTION TAB IMAGE]( https://github.com/christianparobek/skeleSim/doc/action-tab.png )
 
-Next go to the tab "Scenario Conf".  This is where most of your simulation parameters will be defined.  Note that there is a tab structure *within* this tab: "Population characteristics," "Among population migration rate" and "Locus characteristics".  We'll fill out each of these in turn.  First though we must fill out the box on the left.  This defines the very basics: number of populations, etc.
+**Scenario Conf Tab: Population/ sample size, migration, loci  **Next go to the tab "Scenario Conf".  This is where most of your simulation parameters will be defined.  Note that there is a tab structure *within* this tab: "Population characteristics," "Among population migration rate" and "Locus characteristics".  We'll fill out each of these in turn.  First though we must fill out the box on the left.  This defines the very basics: number of populations, etc.
 
 Our simulation is going to be for two disconnected populations that may or may not get connected via management.  So choose "2" for number of populations.  You can see that as you increase the number of populations, more text boxes open on the right- as you add more populations you have to define each population size.  Choose your population sizes and sample sizes.  Let's make one population big (2000) and one small (100).  And we can take 20 samples from each.
 
@@ -30,11 +36,11 @@ Now click on "Among population migration rate".  This page allows you to set eac
 
 Now click on "Locus Characteristics".  This page allows you to set the number of loci (on the left), type of molecular marker (on the left), and mutation rate (on the right).  For this first try we can choose "microsatellite" and leave the mutation rates as their default (1e -4).
 
-Now the basic parameters are set.  The next step is some particular parameters to the underlying simulation engine, either rmetasim or simcoal.  The two things you can do that are specific to rmetasim are to specify the reproduction/ mating/ survival matrices, and to specify the allele frequencies that the population starts with.  In this case we are especially interested to start the population with a given set of allele frequencies.  MORE TEXT NEEDED HERE.
+**Rmetasim Params Tab: life history matrices and allele frequencies  **Now the basic parameters are set.  The next step is some particular parameters to the underlying simulation engine, either rmetasim or simcoal.  The two things you can do that are specific to rmetasim are to specify the reproduction/ mating/ survival matrices, and to specify the allele frequencies that the population starts with.  In this case we are especially interested to start the population with a given set of allele frequencies.  MORE TEXT NEEDED HERE.
 
 Now that you have defined your first scenario, you can click on the "Current ssClass" tab at the top.  This will show you 'under the hood' all the slots in this object.  You can see all the parameters that you just set by looking at "@ scenarios :List of 1".
 
-You can also save the current object.  Just go to the "Actions" tab and click "save skelesim parameters to a file".  Just type in a filename.
+**First Save.  **Its now a good point to save the current object.  Just go to the "Actions" tab and click "save skelesim parameters to a file".  Just type in a filename.
 
 Now, to define the other scenario, the one with migration.  What you want to do is keep all the parameters of the scenario the same except change the migration rate.  So go to the "General Conf" tab and click the up arrow next to "which scenario."  Again, click on the pull down list for "Migration Model" and choose "user".  You can now specify a migration into the population of interest.  Enter a migration rate of 0.1 from population 1 to population 2.  The diagram below the migration table helps you to make sure you've made the migration going in the right direction!
 
