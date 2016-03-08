@@ -22,7 +22,7 @@ The first thing to do is to click on "Intro Questions".  This tab is to help you
 
 You already know you want a forward in time simulation, so move on to "General Conf".  Under here, you name your project.  This should distinguish this project from any other simulation projects you are working on (such as species name, objective, etc).  We'll call this one "Connect_or_not".  Then you choose the number of simulation rep(licates).  The more you run, the longer it takes.  For a first pass, you might run 100.  For more refined estimates you might run 1 000.  Last you choose which analyses you will run (see text explaining the Analyses).  For now, you can check each box.  Lastly, name the directory that you want simulations to run in.  This directory might include already genotyped files, previously saved results, or other related files.  Notice that when you change this, and some other parameters in skeleSim, you see immediate feedback on the right part of the screen.
 
-![ACTION TAB IMAGE]( https://raw.github.com/christianparobek/skeleSim/doc/action-tab.png )
+![ACTION TAB IMAGE]( https://github.com/christianparobek/skeleSim/doc/action-tab.png )
 
 Next go to the tab "Scenario Conf".  This is where most of your simulation parameters will be defined.  Note that there is a tab structure *within* this tab: "Population characteristics," "Among population migration rate" and "Locus characteristics".  We'll fill out each of these in turn.  First though we must fill out the box on the left.  This defines the very basics: number of populations, etc.
 
