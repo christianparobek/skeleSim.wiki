@@ -10,7 +10,7 @@ The following text will walk you through two examples:
 2. power analysis.
 
 
-<center>****Example 1 (FORECASTING):**** </center>
+<center><h1>***Example 1 (FORECASTING):*** </h1></center>
 
 **Objective: To create a forecast of possible outcomes for a population of interest, such as a rare species.**  Say the species has already been genotyped at its current state, and managers would like to know what will happen to the population in 50 years, if no management action is taken or if management is taken to connect this population to another population.  You will want to compare number of alleles that exist in your population under each of these actions: no action, and reconnecting populations.
 
