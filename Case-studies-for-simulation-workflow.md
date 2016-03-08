@@ -1,6 +1,4 @@
-### Please add any examples where you think null model construction using simulators would help access a research question of broad interest (or niche interest). Already published datasets and examples might be useful. Suitable examples will be used in a vignette to help showcase SkeleSim.
-
-_Insert potential examples here_
+### These are examples of null model construction using simulators , to help showcase possible uses of SkeleSim.
 
 ****Overall instructions: getting started**** 
 
@@ -10,7 +8,7 @@ The following text will walk you through two examples: forecasting outcomes and 
 
 ****Example 1 (Sean):**** 
 
-**Objective: To create a forecast of possible outcomes for a population of interest, such as a rare species.**  This species has already been genotyped at its current state, and managers would like to know what will happen to the population in 50 years, if no management action is taken or if management is taken to connect this population to another population.  You will want to compare number of alleles that exist in your population under each of these actions: no action, and reconnecting populations.
+**Objective: To create a forecast of possible outcomes for a population of interest, such as a rare species.**  Say the species has already been genotyped at its current state, and managers would like to know what will happen to the population in 50 years, if no management action is taken or if management is taken to connect this population to another population.  You will want to compare number of alleles that exist in your population under each of these actions: no action, and reconnecting populations.
 
 Because we have a current genetic dataset for the population(s), we want to simulate forward in time (forward in time is the only way to use current genetic data to start the simulation).
 
@@ -28,7 +26,11 @@ Next go to the tab "Scenario Conf".  This is where most of your simulation param
 
 Our simulation is going to be for two disconnected populations that may or may not get connected via management.  So choose "2" for number of populations.  You can see that as you increase the number of populations, more text boxes open on the right- as you add more populations you have to define each population size.  Choose your population sizes and sample sizes.  Let's make one population big (2000) and one small (100).  And we can take 20 samples from each.
 
-Now click on "Among population migration rate".
+Now click on "Among population migration rate".  This page allows you to set each pairwise, directional migration rate (from and to each population from each other population).  Our first scenario is going to assume no migration at all, so enter zeroes in each box.  Note that on the left there is a pull down menu which has different migration models: 2 dimensional stepping stone, etc.  You can try each of these to see the available options.  User means that you will manually define each cell of the matrix- the other options help fill out the cells with internal calculations.  Distance means that a user defined function of dispersal must be given- this will be explained in another vignette (ANOTHER VIGNETTE NEEDED).
+
+Now click on "Locus Characteristics".  This page allows you to set the number of loci (on the left), type of molecular marker (on the left), and mutation rate (on the right).  For this first try we can choose "microsatellite" and leave the mutation rates as their default (1e -4).
+
+Now the basic parameters are set, and the 
 
 
 
