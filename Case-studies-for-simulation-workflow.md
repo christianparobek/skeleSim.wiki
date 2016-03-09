@@ -20,7 +20,7 @@ The skeleSim interface has multiple tabs.  You will usually need to go through a
 
 **Actions tab- saving and loading.  **The first tab "Actions" is mostly for if you are ready to run your simulations (not yet!) or if you have already run some scenarios and want to add a new, different scenario, so you want to upload an existing skeleSim object (nope, not yet).  These other actions will be covered later.
 
-[[https://github.com/christianparobek/skeleSim/doc/action-tab.png]]   
+[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/action-tab.png]]  
 ![ACTION TAB IMAGE]( https://github.com/christianparobek/skeleSim/doc/action-tab.png )
 
 The first thing to do is to click on "Intro Questions".  This tab is to help you decide whether to use a forward in time or coalescent approach.  CONSIDERING DELETING THIS TAB
