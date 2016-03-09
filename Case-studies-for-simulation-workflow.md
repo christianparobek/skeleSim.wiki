@@ -36,19 +36,19 @@ Our simulation is going to be for two disconnected populations that may or may n
 
 Now click on "Among population migration rate".  This page allows you to set each pairwise, directional migration rate (from and to each population from each other population).  Our first scenario is going to assume no migration at all, so enter zeroes in each box.  Note that on the left there is a pull down menu which has different migration models: 2 dimensional stepping stone, etc.  You can try each of these to see the available options.  User means that you will manually define each cell of the matrix- the other options help fill out the cells with internal calculations.  Distance means that a user defined function of dispersal must be given- this will be explained in another vignette (ANOTHER VIGNETTE NEEDED).
 
-![SCENARIO TAB IMAGE 2]( https://github.com/christianparobek/skeleSim/tree/Master/doc/scenario-2.png )
+[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/scenario-2.png]]
 
 Now click on "Locus Characteristics".  This page allows you to set the number of loci (on the left), type of molecular marker (on the left), and mutation rate (on the right).  For this first try we can choose "microsatellite" and leave the mutation rates as their default (1e -4).
 
-![SCENARIO TAB IMAGE 3]( https://github.com/christianparobek/skeleSim/tree/Master/doc/scenario-3.png )
+[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/scenario-3.png]]
 
 **Rmetasim Params Tab: life history matrices and allele frequencies  **Now the basic parameters are set.  The next step is some particular parameters to the underlying simulation engine, either rmetasim or simcoal.  The two things you can do that are specific to rmetasim are to specify the reproduction/ mating/ survival matrices, and to specify the allele frequencies that the population starts with.  In this case we are especially interested to start the population with a given set of allele frequencies.  MORE TEXT NEEDED HERE.
 
 
-![RMETASIM TAB IMAGE 1]( https://github.com/christianparobek/skeleSim/tree/Master/doc/rmetasim-1.png )
+[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/rmetasim-1.png]]
 
 
-![RMETASIM TAB IMAGE 2]( https://github.com/christianparobek/skeleSim/tree/Master/doc/rmetasim-2.png )
+[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/rmetasim-2.png]]
 
 
 Now that you have defined your first scenario, you can click on the "Current ssClass" tab at the top.  This will show you 'under the hood' all the slots in this object.  You can see all the parameters that you just set by looking at "@ scenarios :List of 1".
@@ -75,7 +75,7 @@ So, we want to compare the power of different sampling strategies (different num
 
 To use skelesim to test different sampling strategies, you will want to simulate different demographic histories (different sizes of bottlenecks) as well as different sampling strategies and number of molecular markers.  For example, you may simulate three severities of bottleneck: from a historic size of 50 000 to 500, from a historic size of 10 000 to 500, and from a historic size of 2 000 to 500.  You may simulate (and thus test the power of) genotyping 5, 10, or 20 microsatellites.  Each combination of ‘number of markers’ and ‘population demographic history’ is referred to as a ‘scenario.’  For this kind of study (planning sampling strategy), you may want to simulate many scenarios.
 
-Skelesim will allow you to easily create genetic datasets under these conditions.  It will also summarize the datasets under each scenario with genetic statistics like the M ratio.  You can thus see what M ratio would result from these different bottlenecks, when genotyping is done with a certain number of markers.  You can calculate the mean M ratio as well as the variance, for each scenario. **SkeleSim calculates the M-ratio as part of the "Locus" group of analyses for genind objects from rmetasim. (Michelle)**
+Skelesim will allow you to easily create genetic datasets under these conditions.  It will also summarize the datasets under each scenario with genetic statistics like the M ratio.  You can thus see what M ratio would result from these different bottlenecks, when genotyping is done with a certain number of markers.  You can calculate the mean M ratio as well as the variance, for each scenario. SkeleSim calculates the M-ratio as part of the "Locus" group of analyses for genind objects from rmetasim.
 
 In Hoban et al (2013 Methods in Ecol & Evol), I found that, for species with different sized bottlenecks (specifically European bison and Iberian lynx), very different M-ratios would develop, and that different sampling strategies were appropriate.  In particular, weaker bottlenecks (less severe population size reductions) would require higher sampling efforts.
 
