@@ -44,7 +44,7 @@ Now click on "Locus Characteristics".  This page allows you to set the number of
 
 [[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/scenario-3.png]]
 
-**Rmetasim Params Tab: life history matrices and allele frequencies  **Now the basic parameters are set.  The next step is some particular parameters to the underlying simulation engine, either rmetasim or simcoal.  The two things you can do that are specific to rmetasim are to specify the reproduction/ mating/ survival matrices, and to specify the allele frequencies that the population starts with.  In this case we are especially interested to start the population with a given set of allele frequencies.  MORE TEXT NEEDED HERE.
+**Rmetasim Params Tab: life history matrices and allele frequencies  **Now the basic parameters are set.  The next step is some particular parameters to the underlying simulation engine, either rmetasim or simcoal.  The two things you can do that are specific to rmetasim are to specify the reproduction/ mating/ survival matrices, and to specify the allele frequencies that the population starts with.  In this case we are especially interested to start the population with a given set of allele frequencies.  Skelesim will soon allow inputting actual allele frequencies but for now we'd just like to match the number of alleles in our real dataset to the number of alleles in our simulations.  Here, we might know that some of our loci have 5 alleles per locus, while the rest have 8 alleles per locus.  You must enter these numbers into each of the boxes shown on the screen- don't forget to scroll to the right- there are 20 loci!
 
 
 [[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/rmetasim-1.png]]
