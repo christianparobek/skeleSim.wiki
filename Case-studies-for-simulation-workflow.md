@@ -64,7 +64,7 @@ Now that you have defined your first scenario, you can click on the "Current ssC
 Now, to define the other scenario, the one with migration.  What you want to do is keep all the parameters of the scenario the same except change the migration rate.  So go to the "General Conf" tab and click the up arrow next to "which scenario" so that it says "2".  Careful not to click further (3,4,..) as that will create more new scenarios.  Now, click on the pull down list for "Migration Model" and choose "user".  You can now specify a migration into the population of interest.  Enter a migration rate of 0.1 from population 1 to population 2.  The diagram below the migration table helps you to make sure you've made the migration going in the right direction!
 
 
-[[https://raw.githubusercontent.com/christianparobk/skeleSim/master/doc/new_screens/Tutorial1/screen9_Scen2_diff_migr.png]]
+[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen9_Scen2_diff_migr.png]]
 
 
 And that is all you have to do to create this second scenario.  The unique aspect of skeleSim is that to create a new scenario, just start with one of the existing scenarios, increase the number of scenarios by one, and adjust the parameter you want to change.
