@@ -26,7 +26,11 @@ The first thing to do is to click on "Intro Questions".  This tab is to help you
 
 [image showing how you'd answer these intro questions that would answer forward-in-time]
 
-**General Conf Tab: General parameters of skelesim.**  You already know you want a forward in time simulation, so move on to "General Conf".  Under here, you name your project.  This should distinguish this project from any other simulation projects you are working on (such as species name, objective, etc).  We'll call this one "Connect_or_not". Then you choose the number of simulation rep(licates).  The more you run, the longer it takes.  For a first pass, you might run 100.  For more refined estimates you might run 1 000.  Last you choose which analyses you will run (see text explaining the Analyses).  For now, you can check each box.  Lastly, name the directory that you want simulations to run in.  This directory might include already genotyped files, previously saved results, or other related files.  Notice that when you change this, and some other parameters in skeleSim, you see immediate feedback on the right part of the screen.       
+**General Conf Tab: General parameters of skelesim.**  You already know you want a forward in time simulation, so move on to "General Conf".     
+1. Name your project.  This should distinguish this project from any other simulation projects you are working on (such as species name, objective, etc).  We'll call this one "Connect_or_not". 
+2. Choose the number of simulation rep(licates).  The more you run, the longer it takes.  For a first pass, you might run 100.  For more refined estimates you might run 1 000.     
+3. Choose which analyses you will run (see text explaining the Analyses).  For now, you can check each box.    
+4. Lastly, name the directory in which you want to run simulations.  This directory might include already genotyped files, previously saved results, or other related files.  Notice that when you change this, and some other parameters in skeleSim, you see immediate feedback on the right part of the screen.       
 
 [[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen2_Gen_Conf.png]]   
 
