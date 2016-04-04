@@ -12,11 +12,11 @@ The following text will walk you through two examples:
 
 <center><h1>***Example 1 (FORECASTING):*** </h1></center>
 
-**Objective: To create a forecast of possible outcomes for a population of interest, such as a rare species.**  Say the species has already been genotyped at its current state, and managers would like to know what will happen to the population in 50 years (1) if no management action is taken or (2) if management is taken to connect this population to another population.  You will want to compare number of alleles that exist in your population under each of these actions: no action, reconnecting populations.
+**Objective: To create a forecast of possible outcomes for a population of interest, such as a rare species.**  Say the species has already been genotyped at its current state, and managers would like to know what will happen to the population in 50 years (1) if no management action is taken or (2) if management is taken to connect this population to another population.  You will want to compare number of alleles that exist in your population under both of these actions: no action and reconnecting populations.
 
 Because we have a current genetic dataset for the population(s), we want to simulate forward in time (forward in time is the only way to use current genetic data to start the simulation).
 
-The skeleSim interface has multiple tabs.  You will usually need to go through all the tabs in order to define your simulation parameters.  
+The skeleSim interface has multiple tabs.  You will initially need to go through all the tabs in order to define your simulation parameters.  
 
 **Actions tab- saving and loading.**  The first tab "Actions" is used when you are ready to run your simulations (not yet!) or if you have already run some scenarios and want to add a new, different scenario, so you want to upload an existing skeleSim object (nope, not yet).  These actions will be covered later.
 
