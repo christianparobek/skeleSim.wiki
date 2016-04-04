@@ -43,8 +43,7 @@ The first thing to do is to click on "Intro Questions".  This tab is to help you
 Our simulation is going to be for two disconnected populations that may or may not get connected via management.   
     
 1. Choose "2" for number of populations.  You can see that as you increase the number of populations, more text boxes open on the right- as you add more populations you have to define each population size.  
-
-a. Choose your population sizes and sample sizes.  Let's make one population big (2000) and one small (100).  And we can take 20 samples from each.
+2. Choose your population sizes and sample sizes.  Let's make one population big (2000) and one small (100).  And we can take 20 samples from each.
 
 Now click on "Among population migration rate".  This page allows you to set each pairwise, directional migration rate (from and to each population from each other population).  Our first scenario is going to assume no migration at all, so select "user" under the Migration Model and enter zeroes in each box.  Note that on the left there is a pull down menu which has different migration models: 2 dimensional stepping stone, etc.  (You can try each of these to see the available options and what each looks like.)  'User' means that you will manually define each cell of the matrix- the other options help fill out the cells with internal calculations.  Distance means that a user defined function of dispersal must be given- this will be explained in another vignette (ANOTHER VIGNETTE NEEDED).
 
@@ -54,7 +53,7 @@ Now click on "Locus Characteristics".  This page allows you to set the number of
 
 [[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen5_Loc_Mut_rate.png]]
 
-**Rmetasim Params Tab: life history matrices and allele frequencies  **Now the basic parameters are set.  The next step is some particular parameters to the underlying simulation engine, either rmetasim or simcoal.  The two things you can do that are specific to rmetasim are to specify the reproduction/ mating/ survival matrices, and to specify the allele frequencies that the population starts with.  In this case we are especially interested to start the population with a given set of allele frequencies.  Skelesim will soon allow inputting actual allele frequencies but for now we'd just like to match the number of alleles in our real dataset to the number of alleles in our simulations.  Here, we might know that some of our loci have 5 alleles per locus, while the rest have 8 alleles per locus.  You must enter these numbers into each of the boxes shown on the screen- don't forget to scroll to the right- there are 20 loci!
+**Rmetasim Params Tab: life history matrices and allele frequencies**  Now the basic parameters are set.  The next step is some particular parameters to the underlying simulation engine, either rmetasim or simcoal.  The two things you can do that are specific to rmetasim are to specify the reproduction/ mating/ survival matrices, and to specify the allele frequencies that the population starts with.  In this case we are especially interested to start the population with a given set of allele frequencies.  Skelesim will soon allow inputting actual allele frequencies but for now we'd just like to match the number of alleles in our real dataset to the number of alleles in our simulations.  Here, we might know that some of our loci have 5 alleles per locus, while the rest have 8 alleles per locus.  You must enter these numbers into each of the boxes shown on the screen- don't forget to scroll to the right- there are 20 loci!
 
 
 [[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen6_Metasim_pop_matrices.png]]
@@ -69,9 +68,9 @@ Now that you have defined your first scenario, you can click on the "Current ssC
 [[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen8_ssClass.png]]
 
 
-**First Save.  **Its now a good point to save the current object.  Just go to the "Actions" tab and click "save skelesim parameters to a file".  Just type in a filename.
+**First Save.**  It's now a good point to save the current object.  Just go to the "Actions" tab and click "save skelesim parameters to a file".  Just type in a filename.
 
-Now, to define the other scenario, the one with migration.  What you want to do is keep all the parameters of the scenario the same except change the migration rate.  So go to the "General Conf" tab and click the up arrow next to "which scenario" so that it says "2".  Careful not to click further (3,4,..) as that will create more new scenarios.  Now, click on the pull down list for "Migration Model" and choose "user".  You can now specify a migration into the population of interest.  Enter a migration rate of 0.1 from population 1 to population 2.  The diagram below the migration table helps you to make sure you've made the migration going in the right direction!
+Now, to define the other scenario, the one with migration.  What you want to do is keep all the parameters of the scenario the same except change the migration rate.  So go to the "Scenario Conf" tab and click the up arrow next to "which scenario" so that it says "2".  Careful not to click further (3,4,..) as that will create more new scenarios.  Now, click on the pull down list for "Migration Model" and choose "user".  You can now specify a migration into the population of interest.  Enter a migration rate of 0.1 from population 1 to population 2.  The diagram below the migration table helps you to make sure you've made the migration going in the right direction!
 
 
 [[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen9_Scen2_diff_migr.png]]
