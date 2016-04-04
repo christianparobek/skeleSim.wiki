@@ -26,7 +26,8 @@ The first thing to do is to click on "Intro Questions".  This tab is to help you
 
 [image showing how you'd answer these intro questions that would answer forward-in-time]
 
-**General Conf Tab: General parameters of skelesim.**  You already know you want a forward in time simulation, so move on to "General Conf".     
+**General Conf Tab: General parameters of skelesim.**  You already know you want a forward in time simulation, so move on to "General Conf".   
+       
 1. Name your project.  This should distinguish this project from any other simulation projects you are working on (such as species name, objective, etc).  We'll call this one "Connect_or_not". 
 2. Choose the number of simulation rep(licates).  The more you run, the longer it takes.  For a first pass, you might run 100.  For more refined estimates you might run 1 000.     
 3. Choose which analyses you will run (see text explaining the Analyses).  For now, you can check each box.    
