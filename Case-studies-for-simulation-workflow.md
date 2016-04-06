@@ -38,7 +38,7 @@ The first thing to do is to click on "Intro Questions".  This tab is to help you
 
 **Scenario Conf Tab: Population/ sample size, migration, loci** Next go to the tab "Scenario Conf".  This is where most of your simulation parameters will be defined.  Note that there is a tab structure *within* this tab: "Population characteristics," "Among population migration rate" and "Locus characteristics".  We'll fill out each of these in turn.  First though we must fill out the box on the left.  This defines the very basics: number of populations, etc.
 
-[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen3_Pop_Samp_Sizes.png]]
+[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen3_Pop_Samp_Sizes.png]]   
 
 Our simulation is going to be for two disconnected populations that may or may not get connected via management.   
     
@@ -51,12 +51,12 @@ Now click on "Among population migration rate".  This page allows you to set eac
 
 Now click on "Locus Characteristics".  This page allows you to set the number of loci (on the left), type of molecular marker (on the left), and mutation rate (on the right).  For this first try we can choose "microsatellite" and leave the mutation rates as their default (1e -4).  Type in 20 for number of loci.  (Another vignette will walk you through how to analyze the power of different numbers of loci)(ANOTHER VIGNETTE NEEDED).
 
-[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen5_Loc_Mut_rate.png]]
+[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen5_Loc_Mut_rate.png]]  
 
 **Rmetasim Params Tab: life history matrices and allele frequencies**  Now the basic parameters are set.  The next step is some particular parameters to the underlying simulation engine, either rmetasim or simcoal.  The two things you can do that are specific to rmetasim are to specify the reproduction/ mating/ survival matrices, and to specify the allele frequencies that the population starts with.  In this case we are especially interested to start the population with a given set of allele frequencies.  Skelesim will soon allow inputting actual allele frequencies but for now we'd just like to match the number of alleles in our real dataset to the number of alleles in our simulations.  Here, we might know that some of our loci have 5 alleles per locus, while the rest have 8 alleles per locus.  You must enter these numbers into each of the boxes shown on the screen- don't forget to scroll to the right- there are 20 loci!
 
 
-[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen6_Metasim_pop_matrices.png]]
+[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen6_Metasim_pop_matrices.png]]   
 
 
 [[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen7_Metasim_allele_freq.png]]
