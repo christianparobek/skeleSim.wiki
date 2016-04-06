@@ -115,7 +115,7 @@ The first thing to do is to click on "Intro Questions".  This tab is to help you
 Next click on the next tab within "Scenario Conf"- "Among population migration rate"  Here, first click the "user" migration Model on the left.  Then, fill in a migration rate of 0.01 from each population to the other.
 
 
-[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial2/screen5_migr_rates.jpg]]  
+[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial2/screen5_migr_rates.JPG]]  
 
 
 Next, click on "Locus Characteristics".  Here, define the number of loci to "20".  We will leave all mutation rates at the default for now.  Ok, now all scenario parameters are set.  We will move on to setting simulator specific parameters, in this case for Simcoal.
