@@ -133,7 +133,7 @@ Next, click on "Locus Characteristics".  Here, define the number of loci to "20"
 Next is to determine the growth rates.  This requires a calculation based on the simple logistic growth equation.  In simcoal, a population that has been undergoing demographic decline is simulated using an expansion going back in time (the reverse of a decline).  For a population of current size 100 to reach a population size of 1000, 50 generations ago, will require a growth rate of 0.046053.  So type this into the population growth rate box for population 2.  Leave population 1 growth rate as 0 (steady size).
 
 
-
+<center><h1>***Other examples to be completed later*** </h1></center>
 
 ****Example 2 (Sean):**** Power analysis type/ method evaluation type. I wanted to compare the power of two bottleneck-detection methods and different sampling strategies, under different models of population decline. I found that for two different models of population decline (instantaneous and gradual), the two methods (M-ratio and heterozygote excess) performed differently. I wanted to, in the end, identify a method that would work well in different situations. Overall the heterozygote excess test was more effective, but both methods were poor under gradual declines. Increasing markers showed increasing power but with somewhat diminishing returns. See Hoban et al 2013 Molecular Ecology
 
