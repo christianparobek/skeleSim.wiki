@@ -127,7 +127,7 @@ Next, click on "Locus Characteristics".  Here, define the number of loci to "20"
 **Simcoal Params Tab: historical events, growth rates, sample times  **Now the basic parameters are set.  The next step is some particular parameters to the underlying simulation engine, either rmetasim or simcoal.  The three things you can do that are specific to simcoal are historical events, growth rates, and sample times.  We will focus on historical events and growth rates for this tutorial.  First we will define the historical event.  In this simulation, the two populations will have a common ancestral population, so they need to merge at some time in the past.  We will simulate a divergence 50 generations ago.  To do this, click above the population "2" in the graphic.  Then click on the population 1, approximately where in time you want the event to occur.  Here we want it to occur at about 50.
 
 
-[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial2/screen7_simcoal_history.jpg]]  
+[[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial2/screen7_simcoal_history.JPG]]  
 
 
 Next is to determine the growth rates.  This requires a calculation based on the simple logistic growth equation.  In simcoal, a population that has been undergoing demographic decline is simulated using an expansion going back in time (the reverse of a decline).  For a population of current size 100 to reach a population size of 1000, 50 generations ago, will require a growth rate of 0.046053.  So type this into the population growth rate box for population 2.  Leave population 1 growth rate as 0 (steady size).
