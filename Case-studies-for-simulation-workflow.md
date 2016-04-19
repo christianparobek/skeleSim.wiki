@@ -1,4 +1,4 @@
-### These are examples of null model construction using simulators , to help showcase possible uses of SkeleSim.
+### These are examples of null model construction using simulators, to help showcase possible uses of SkeleSim.
 
 ****Overall instructions: getting started**** 
    
@@ -7,7 +7,7 @@
      skeleSimGUI()    
 
 
-Skelesim involves several steps of operation.  First you will perform some basic setup tasks like file naming, choosing a simulator.  Then you will define your first scenario.  Additional scenarios will be easy to add after that.  Each step occurs through a GUI interface.  At any time you can also see "under the hood" by looking at the skeleSim object, which has all parameters of all scenarios (and more).
+Skelesim involves several steps of operation.  First you will perform some basic setup tasks like setting a root directory, file naming, and choosing a simulator.  Then you will define your first scenario. Additional scenarios will be easy to add after that. Each step occurs through a GUI interface. At any time you can also see "under the hood" by looking at the skeleSim object, which has all parameters of all scenarios (and more).
 
 The following text will walk you through two examples: 
 
@@ -23,18 +23,18 @@ Because we have a current genetic dataset for the population(s), we want to simu
 
 The skeleSim interface has multiple tabs.  You will initially need to go through all the tabs in order to define your simulation parameters.  
 
-**Actions tab- saving and loading.**  The first tab "Actions" is used when you are ready to run your simulations (not yet!) or if you have already run some scenarios and want to add a new, different scenario, so you want to upload an existing skeleSim object (nope, not yet).  These actions will be covered later.
+**Actions tab- saving and loading.**  The first tab "Actions" is used when you are ready to run your simulations (not yet!) or if you have already run some scenarios and want to add a new, different scenario, so you want to upload an existing skeleSim object (nope, not yet). These actions will be covered later. You will want to set your 'Simulation Root Directory'. 
 
 [[https://raw.githubusercontent.com/christianparobek/skeleSim/master/doc/new_screens/Tutorial1/screen1_Actions.png]]   
 
-The first thing to do is to click on "Intro Questions".  This tab is to help you decide whether to use a forward in time or coalescent approach.  
+The first thing to do is to click on "Help Choosing Simulator". This tab is to help you decide whether to use a forward in time or coalescent approach.  
 
 [image showing how you'd answer these intro questions that would answer forward-in-time]
 
 **General Conf Tab: General parameters of skelesim.**  You already know you want a forward in time simulation, so move on to "General Conf".   
        
 1. Name your project.  This should distinguish this project from any other simulation projects you are working on (such as species name, objective, etc).  We'll call this one "Connect_or_not". 
-2. Choose the number of simulation rep(licates).  The more you run, the longer it takes.  For a first pass, you might run 100.  For more refined estimates you might run 1 000.     
+2. Choose the number of simulation rep(licates).  The more you run, the longer it takes.  For a first pass, you might run 100. For more refined estimates you might run 1 000.     
 3. Choose which analyses you will run (see text explaining the Analyses).  For now, you can check each box.   
 4. Set the number of permutations for significance tests.  *what now?*    
 5. Lastly, name the directory in which you want to run simulations.  This directory might include already genotyped files, previously saved results, or other related files.  Notice that when you change this, and some other parameters in skeleSim, you see immediate feedback on the right part of the screen.       
