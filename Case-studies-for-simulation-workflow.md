@@ -1,6 +1,11 @@
 ### These are examples of null model construction using simulators , to help showcase possible uses of SkeleSim.
 
 ****Overall instructions: getting started**** 
+   
+
+     library(skeleSim)     
+     skeleSimGUI()    
+
 
 Skelesim involves several steps of operation.  First you will perform some basic setup tasks like file naming, choosing a simulator.  Then you will define your first scenario.  Additional scenarios will be easy to add after that.  Each step occurs through a GUI interface.  At any time you can also see "under the hood" by looking at the skeleSim object, which has all parameters of all scenarios (and more).
 
